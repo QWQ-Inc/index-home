@@ -48,18 +48,20 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="globe-stage" aria-hidden="true">
-            <div className="globe-frame">
-              <div className="globe">
-                <span className="globe-axis globe-axis-one" />
-                <span className="globe-axis globe-axis-two" />
-                <span className="globe-slash">/</span>
-                <i className="node node-one" />
-                <i className="node node-two" />
-                <i className="node node-three" />
+          <div className="scope-stage" aria-hidden="true">
+            <div className="scope-frame">
+              <div className="scope">
+                <span className="sweep" />
+                <span className="orbit orbit-1" />
+                <span className="orbit orbit-2" />
+                <span className="orbit orbit-3" />
+                <span className="core" />
+                <i className="node node-a" />
+                <i className="node node-b" />
+                <i className="node node-c" />
               </div>
             </div>
-            <div className="globe-meta">
+            <div className="scope-meta">
               <span>{site.coordinate}</span>
               <span>{site.coverage}</span>
             </div>
