@@ -7,27 +7,27 @@
 export const site = {
   // 公司名称
   name: "QWQ Inc.",
-  // 品牌小标签（页眉右上角风格的大写短语）
-  brandLabel: "SOFTWARE STUDIO / DELAWARE",
-  // 成立年份标记
-  est: "EST. 2024",
+  // 页眉右上角的注册信息胶囊
+  badge: "EST. 2024 · DELAWARE",
 
   // Hero 区
-  eyebrow: "连接，不止于想象",
-  titleLine1: "好的产品",
-  titleLine2: "连接世界", // 第二行带渐变
+  kicker: "CLOUD · NETWORK · SOFTWARE",
+  titleLine1: "好的产品，",
+  titleLine2: "连接世界", // 带绿→黄渐变
+  englishLine: "We build software that connects the world.",
   heroText:
     "QWQ Inc. 是一家注册于美国特拉华州的科技公司，专注云计算、网络与智能软件，让每一个好想法抵达值得连接的人。",
-  // Hero 下方的大写索引词
-  index: ["CLOUD", "NETWORK", "SOFTWARE"],
 
-  // 地球图形上的坐标 / 文案
-  coordinate: "39°N",
-  coverage: "WORLDWIDE",
+  // 行动按钮
+  ctaPrimary: { label: "联系我们", href: "mailto:hello@qwq.inc" },
+  ctaSecondary: { label: "了解更多", href: "#about" },
+
+  // 能力标签（Hero 下方的小胶囊）
+  capabilities: ["弹性云计算", "全球网络", "智能软件", "安全合规"],
 
   // 联系方式
   email: "hello@qwq.inc",
-  // 社交 / 外部链接（把 href 换成你的真实地址即可；留空的会自动隐藏）
+  // 社交 / 外部链接（把 href 换成真实地址即可；留空的会自动隐藏）
   links: [
     { type: "mail", label: "Email", href: "mailto:hello@qwq.inc" },
     { type: "x", label: "X", href: "" },
