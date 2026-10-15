@@ -1,45 +1,36 @@
 import type { Metadata } from "next";
-import { Sora, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Space_Mono } from "next/font/google";
 import "./globals.css";
 import { site } from "@/lib/site";
 
-const sora = Sora({
+const grotesk = Space_Grotesk({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-sora",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-grotesk",
   display: "swap",
 });
 
-const mono = JetBrains_Mono({
+const mono = Space_Mono({
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
+  weight: ["400", "700"],
   variable: "--font-mono",
   display: "swap",
 });
 
-const description = site.heroText;
+const description = site.lead;
 
 export const metadata: Metadata = {
-  title: `${site.name} | 好的产品，连接世界`,
+  title: `${site.name} — 科技公司`,
   description,
   keywords: ["QWQ", "QWQ Inc", "云计算", "网络", "软件", "科技", "cloud", "software"],
-  openGraph: {
-    title: site.name,
-    description,
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: site.name,
-    description,
-  },
+  openGraph: { title: site.name, description, type: "website" },
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="zh-CN" className={`${sora.variable} ${mono.variable}`}>
+    <html lang="zh-CN" className={`${grotesk.variable} ${mono.variable}`}>
       <body>{children}</body>
     </html>
   );

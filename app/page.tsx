@@ -1,5 +1,4 @@
 import Icon from "@/components/Icons";
-import Emblem from "@/components/Emblem";
 import { site } from "@/lib/site";
 
 export default function Home() {
@@ -8,76 +7,79 @@ export default function Home() {
 
   return (
     <main className="page" id="top">
-      <div className="shell">
+      <div className="frame">
         {/* ---------------- Header ---------------- */}
-        <header className="header">
-          <a className="brand" href="#top" aria-label={site.name}>
-            <span className="brand-mark">Q</span>
-            <span className="brand-name">{site.name}</span>
+        <header className="hd">
+          <a className="wordmark" href="#top" aria-label={site.name}>
+            <span className="sq">Q</span>
+            <span>{site.name}</span>
           </a>
-          <span className="badge">
-            <i className="badge-dot" aria-hidden="true" />
-            {site.badge}
-          </span>
+          <span className="hd-meta">{site.headerMeta}</span>
         </header>
 
         {/* ---------------- Hero ---------------- */}
         <section className="hero">
-          <div className="hero-copy">
-            <p className="kicker">{site.kicker}</p>
+          <div className="hero-main">
+            <p className="eyebrow">{site.eyebrow}</p>
             <h1>
-              <span>{site.titleLine1}</span>
-              <span className="grad">{site.titleLine2}</span>
+              <span className="l1">{site.headlineLine1}</span>
+              <span className="l2">
+                {site.headlineLead}
+                <span className="mark">{site.headlineMark}</span>
+                {site.headlineTail}
+              </span>
             </h1>
-            <p className="english">{site.englishLine}</p>
-            <p className="lead">{site.heroText}</p>
-
-            <div className="actions">
-              <a className="btn btn-primary" href={site.ctaPrimary.href}>
+            <p className="lead">{site.lead}</p>
+            <div className="cta-row">
+              <a className="btn" href={site.ctaPrimary.href}>
                 {site.ctaPrimary.label}
-                <Icon name="arrow" size={17} />
+                <Icon name="arrow" size={16} />
               </a>
-              <a className="btn btn-ghost" href={site.ctaSecondary.href}>
-                {site.ctaSecondary.label}
+              <a className="email-inline" href={`mailto:${site.email}`}>
+                {site.email}
               </a>
             </div>
+          </div>
 
-            <ul className="caps" aria-label="核心能力">
-              {site.capabilities.map((c) => (
-                <li key={c}>{c}</li>
+          <aside className="panel" aria-hidden="true">
+            <span className="panel-tag">{site.panelTag}</span>
+            <div className="panel-lines">
+              {site.panelLines.map((line) => (
+                <span key={line}>{line}</span>
               ))}
-            </ul>
-          </div>
-
-          <div className="hero-visual" aria-hidden="true">
-            <Emblem />
-          </div>
+            </div>
+            <span className="panel-foot">{site.panelFoot}</span>
+          </aside>
         </section>
 
+        {/* ---------------- Index ---------------- */}
+        <div className="index">
+          {site.services.map((s) => (
+            <div className="idx" key={s.no}>
+              <span className="idx-no">{s.no}</span>
+              <span className="idx-name">{s.name}</span>
+            </div>
+          ))}
+        </div>
+
         {/* ---------------- Footer ---------------- */}
-        <footer className="footer" id="about">
+        <footer className="ft">
           <span className="colophon">
             © {year} {site.name} · {site.incorporation}
           </span>
-          <div className="contact">
-            <span className="contact-label">联系</span>
-            <a className="contact-email" href={`mailto:${site.email}`}>
-              {site.email}
-            </a>
-            <div className="contact-links">
-              {links.map((l) => (
-                <a
-                  key={l.type}
-                  href={l.href}
-                  target={l.type === "mail" ? undefined : "_blank"}
-                  rel={l.type === "mail" ? undefined : "noreferrer"}
-                  aria-label={l.label}
-                  title={l.label}
-                >
-                  <Icon name={l.type} size={17} />
-                </a>
-              ))}
-            </div>
+          <div className="ft-links">
+            {links.map((l) => (
+              <a
+                key={l.type}
+                href={l.href}
+                target={l.type === "mail" ? undefined : "_blank"}
+                rel={l.type === "mail" ? undefined : "noreferrer"}
+                aria-label={l.label}
+                title={l.label}
+              >
+                <Icon name={l.type} size={16} />
+              </a>
+            ))}
           </div>
         </footer>
       </div>
