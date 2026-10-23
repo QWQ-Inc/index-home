@@ -5,20 +5,17 @@
 
 export const site = {
   name: "QWQ Inc.",
-  // 主标语（工整短句）
-  slogan: "化繁为简，连接世界",
-  // 能力小标（安静的一行）
-  tagline: "CLOUD · NETWORK · SOFTWARE",
-  // 公司定位行
-  locale: "A technology company · Incorporated in Delaware, U.S.A.",
-  // 公司简介
-  description:
-    "QWQ Inc. 是一家注册于美国特拉华州的科技公司，专注云计算、网络与智能软件。我们把复杂的技术打磨成简单好用的产品，让每一次连接更可靠。",
-  email: "hello@qwq.inc",
+  // 平实的一句介绍（两句短句，陈述事实，不堆营销词）
+  intro:
+    "QWQ 是一家注册于美国特拉华州的科技公司，做云计算、网络和软件。如果正好是你需要的，欢迎直接联系。",
+
+  // 联系方式：CEO 直达
+  contactLabel: "CEO 直达",
+  email: "ruixu@wecom.qwq.us",
 
   // 社交 / 外部链接（href 留空自动隐藏）
   links: [
-    { type: "mail", label: "Email", href: "mailto:hello@qwq.inc" },
+    { type: "mail", label: "Email", href: "mailto:ruixu@wecom.qwq.us" },
     { type: "x", label: "X", href: "" },
     { type: "github", label: "GitHub", href: "" },
   ],

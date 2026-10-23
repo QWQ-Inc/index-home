@@ -8,21 +8,15 @@ export default function Home() {
   return (
     <main className="page">
       <article className="card">
-        <div className="logo">
+        <div className="lockup">
           <span className="sq">Q</span>
           <span className="name">{site.name}</span>
         </div>
 
-        <h1 className="slogan">{site.slogan}</h1>
-        <span className="accent" aria-hidden="true" />
-        <p className="tagline">{site.tagline}</p>
-
-        <p className="locale">{site.locale}</p>
-
-        <p className="desc">{site.description}</p>
+        <p className="intro">{site.intro}</p>
 
         <p className="contact">
-          联系我们：
+          <span className="tag">{site.contactLabel}</span>
           <a href={`mailto:${site.email}`}>{site.email}</a>
         </p>
 

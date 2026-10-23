@@ -1,15 +1,14 @@
 :root {
-  --bg: #fcfcf9;
-  --ink: #1e201a;
-  --ink-soft: #52564a;
-  --ink-faint: #9a9d8e;
+  --bg: #fcfcfa;
+  --ink: #222420;
+  --ink-soft: #4d4f48;
+  --ink-faint: #9a9c90;
   --green: #3c8f31;
   --green-deep: #2a6c21;
-  --yellow: #ffcf2e;
-  --hair: #e7e7da;
-  --font-grotesk: var(--font-grotesk), "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  --font-cjk: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", system-ui, sans-serif;
-  --font-mono: var(--font-mono), ui-monospace, Menlo, monospace;
+  --yellow: #ffd23a;
+  --hair: #e6e6db;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
 }
 
 * {
@@ -24,9 +23,9 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  font-family: var(--font-cjk);
+  font-family: var(--sans);
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
 }
 
 a {
@@ -34,101 +33,77 @@ a {
   text-decoration: none;
 }
 
-/* ---------------- Centered layout ---------------- */
+/* ---------------- Layout ---------------- */
 .page {
   min-height: 100svh;
   display: grid;
   place-items: center;
-  padding: clamp(40px, 8vh, 96px) 24px;
+  padding: clamp(40px, 10vh, 110px) 26px;
 }
 
 .card {
   width: 100%;
-  max-width: 640px;
+  max-width: 560px;
   text-align: center;
 }
 
-/* ---------------- Logo ---------------- */
-.logo {
+/* ---------------- Brand lockup ---------------- */
+.lockup {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  margin-bottom: clamp(36px, 6vh, 56px);
+  gap: 13px;
+  padding-bottom: 10px;
+  border-bottom: 4px solid var(--yellow);
 }
 
 .sq {
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
   display: grid;
   place-items: center;
   background: var(--green);
   color: #fff;
-  font-family: var(--font-grotesk);
   font-weight: 700;
-  font-size: 18px;
+  font-size: 22px;
 }
 
 .name {
-  font-family: var(--font-grotesk);
   font-weight: 700;
-  font-size: 20px;
+  font-size: 30px;
   letter-spacing: -0.01em;
 }
 
-/* ---------------- Slogan ---------------- */
-.slogan {
-  margin: 0;
-  font-family: var(--font-cjk);
-  font-weight: 700;
-  font-size: clamp(32px, 6vw, 52px);
-  line-height: 1.22;
-  letter-spacing: 0.02em;
-  color: var(--ink);
-}
-
-.accent {
-  display: block;
-  width: 52px;
-  height: 3px;
-  margin: clamp(20px, 3vh, 28px) auto clamp(16px, 2.4vh, 22px);
-  background: linear-gradient(90deg, var(--green), var(--yellow));
-}
-
-.tagline {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.22em;
-  color: var(--green-deep);
-}
-
-.locale {
-  margin: clamp(26px, 4vh, 36px) 0 0;
-  font-family: var(--font-grotesk);
-  font-size: 14.5px;
-  font-weight: 500;
-  color: var(--ink-faint);
-}
-
-/* ---------------- Description ---------------- */
-.desc {
-  max-width: 500px;
-  margin: 18px auto 0;
+/* ---------------- Intro ---------------- */
+.intro {
+  max-width: 460px;
+  margin: clamp(34px, 6vh, 52px) auto 0;
   text-align: left;
   color: var(--ink-soft);
-  font-size: 16px;
+  font-size: 16.5px;
   line-height: 2;
 }
 
+/* ---------------- Contact ---------------- */
 .contact {
-  margin: clamp(26px, 4vh, 34px) 0 0;
-  font-size: 15px;
-  color: var(--ink-soft);
+  margin: clamp(28px, 4vh, 38px) 0 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+}
+
+.tag {
+  background: var(--green);
+  color: #fff;
+  font-size: 13px;
+  padding: 4px 10px;
+  letter-spacing: 0.02em;
 }
 
 .contact a {
   color: var(--green-deep);
-  border-bottom: 1px solid rgba(60, 143, 49, 0.35);
+  font-weight: 500;
+  border-bottom: 1px solid rgba(60, 143, 49, 0.4);
   padding-bottom: 1px;
   transition: border-color 0.18s;
 }
@@ -139,20 +114,18 @@ a {
 
 /* ---------------- Footer ---------------- */
 .ft {
-  margin-top: clamp(48px, 9vh, 88px);
+  margin-top: clamp(52px, 11vh, 100px);
   padding-top: 22px;
   border-top: 1px solid var(--hair);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 14px 20px;
+  gap: 12px 18px;
 }
 
 .copyright {
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  letter-spacing: 0.03em;
+  font-size: 12.5px;
   color: var(--ink-faint);
 }
 
@@ -183,8 +156,15 @@ a {
 }
 
 @media (max-width: 480px) {
-  .desc {
-    font-size: 15px;
+  .name {
+    font-size: 26px;
+  }
+  .intro {
+    font-size: 16px;
+  }
+  .contact {
+    flex-direction: column;
+    gap: 10px;
   }
   .ft {
     flex-direction: column;
