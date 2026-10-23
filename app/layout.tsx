@@ -17,7 +17,7 @@ const mono = Space_Mono({
   display: "swap",
 });
 
-const description = site.lead;
+const description = site.description;
 
 export const metadata: Metadata = {
   title: `${site.name} — 科技公司`,
