@@ -6,6 +6,7 @@
 export const site = {
   name: "QWQ Inc.",
   email: "ruixu@wecom.qwq.us",
+  address: "8 The Green, Suite 13589, Dover, DE 19901, U.S.A.",
   incorporation: "Incorporated in Delaware, U.S.A.",
 
   // 社交 / 外部链接（href 留空自动隐藏）
@@ -21,6 +22,7 @@ export const site = {
       intro:
         "库哇库股份有限公司（QWQ Inc.）注册于美国特拉华州，做云计算、网络和软件。如果正好是你需要的，欢迎直接联系。",
       contactLabel: "CEO 直达",
+      addressLabel: "地址",
       // 指向另一种语言
       other: { label: "EN", href: "/en", aria: "Switch to English" },
     },
@@ -30,6 +32,7 @@ export const site = {
       intro:
         "QWQ Inc. is a technology company incorporated in Delaware, U.S.A. We build cloud, networking and software. If that's what you need, reach out directly.",
       contactLabel: "Direct to CEO",
+      addressLabel: "Address",
       other: { label: "中文", href: "/", aria: "切换到中文" },
     },
   },

@@ -28,6 +28,11 @@ export default function Landing({ lang }: { lang: Locale }) {
           <a href={`mailto:${site.email}`}>{site.email}</a>
         </p>
 
+        <p className="address">
+          <span className="addr-label">{t.addressLabel}</span>
+          {site.address}
+        </p>
+
         <footer className="ft">
           <span className="copyright">
             © {year} {site.name} · {site.incorporation}
