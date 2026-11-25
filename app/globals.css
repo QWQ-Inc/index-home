@@ -35,10 +35,33 @@ a {
 
 /* ---------------- Layout ---------------- */
 .page {
+  position: relative;
   min-height: 100svh;
   display: grid;
   place-items: center;
   padding: clamp(40px, 10vh, 110px) 26px;
+}
+
+/* ---------------- Language switch ---------------- */
+.lang-switch {
+  position: fixed;
+  top: clamp(16px, 3vw, 26px);
+  right: clamp(16px, 4vw, 38px);
+  z-index: 10;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  padding: 6px 13px;
+  border: 1px solid var(--hair);
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(4px);
+  transition: color 0.18s, border-color 0.18s, background 0.18s;
+}
+
+.lang-switch:hover {
+  color: #fff;
+  background: var(--green);
+  border-color: var(--green);
 }
 
 .card {

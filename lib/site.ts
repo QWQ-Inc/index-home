@@ -1,19 +1,12 @@
 // =============================================================
 //  站点内容配置 / Site content config
-//  只需修改下面的内容即可更新官网，无需改动组件代码。
+//  公共信息在顶层，分语言文案在 locales 下。改这里即可更新两种语言。
 // =============================================================
 
 export const site = {
   name: "QWQ Inc.",
-  // 中文公司名
-  cnName: "库哇库股份有限公司",
-  // 平实的一句介绍（两句短句，陈述事实，不堆营销词）
-  intro:
-    "库哇库股份有限公司（QWQ Inc.）注册于美国特拉华州，做云计算、网络和软件。如果正好是你需要的，欢迎直接联系。",
-
-  // 联系方式：CEO 直达
-  contactLabel: "CEO 直达",
   email: "ruixu@wecom.qwq.us",
+  incorporation: "Incorporated in Delaware, U.S.A.",
 
   // 社交 / 外部链接（href 留空自动隐藏）
   links: [
@@ -21,7 +14,26 @@ export const site = {
     { type: "github", label: "GitHub", href: "" },
   ],
 
-  incorporation: "Incorporated in Delaware, U.S.A.",
+  locales: {
+    zh: {
+      htmlLang: "zh-CN",
+      subName: "库哇库股份有限公司",
+      intro:
+        "库哇库股份有限公司（QWQ Inc.）注册于美国特拉华州，做云计算、网络和软件。如果正好是你需要的，欢迎直接联系。",
+      contactLabel: "CEO 直达",
+      // 指向另一种语言
+      other: { label: "EN", href: "/en", aria: "Switch to English" },
+    },
+    en: {
+      htmlLang: "en",
+      subName: "",
+      intro:
+        "QWQ Inc. is a technology company incorporated in Delaware, U.S.A. We build cloud, networking and software. If that's what you need, reach out directly.",
+      contactLabel: "Direct to CEO",
+      other: { label: "中文", href: "/", aria: "切换到中文" },
+    },
+  },
 };
 
+export type Locale = keyof typeof site.locales;
 export type SiteLink = (typeof site.links)[number];
