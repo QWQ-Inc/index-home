@@ -28,10 +28,14 @@ export default function Landing({ lang }: { lang: Locale }) {
           <a href={`mailto:${site.email}`}>{site.email}</a>
         </p>
 
-        <p className="address">
-          <span className="addr-label">{t.addressLabel}</span>
-          {site.address}
-        </p>
+        <div className="meta">
+          <span className="meta-label">{t.phoneLabel}</span>
+          <span className="meta-val">
+            <a href={`tel:${site.phone.replace(/[^+\d]/g, "")}`}>{site.phone}</a>
+          </span>
+          <span className="meta-label">{t.addressLabel}</span>
+          <span className="meta-val">{site.address}</span>
+        </div>
 
         <footer className="ft">
           <span className="copyright">
