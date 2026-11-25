@@ -17,8 +17,7 @@ export const site = {
 
   // 社交 / 外部链接（href 留空自动隐藏）
   links: [
-    { type: "mail", label: "Email", href: "mailto:ruixu@wecom.qwq.us" },
-    { type: "x", label: "X", href: "" },
+    { type: "x", label: "X", href: "https://x.com/qwqinc" },
     { type: "github", label: "GitHub", href: "" },
   ],
 

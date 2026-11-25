@@ -9,7 +9,6 @@ export default function Home() {
     <main className="page">
       <article className="card">
         <div className="lockup">
-          <span className="sq">Q</span>
           <span className="name">{site.name}</span>
         </div>
         <p className="cn-name">{site.cnName}</p>
