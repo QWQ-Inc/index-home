@@ -8,12 +8,16 @@ export const site = {
   email: "ruixu@wecom.qwq.us",
   phone: "+1-213-998-2166",
   address: "8 The Green, Suite 13589, Dover, DE 19901, U.S.A.",
+  regNo: "10635829",
+  lei: "8945007YDXO7ENAKJC32",
+  leiUrl: "https://search.gleif.org/#/record/8945007YDXO7ENAKJC32",
   incorporation: "Incorporated in Delaware, U.S.A.",
 
   // 社交 / 外部链接（href 留空自动隐藏）
   links: [
     { type: "x", label: "X", href: "https://x.com/qwqinc" },
     { type: "stripe", label: "Stripe", href: "https://stripe.com/@qwqus" },
+    { type: "gleif", label: "LEI · GLEIF", href: "https://search.gleif.org/#/record/8945007YDXO7ENAKJC32" },
     { type: "github", label: "GitHub", href: "https://github.com/QWQ-Inc" },
   ],
 
@@ -26,6 +30,8 @@ export const site = {
       contactLabel: "CEO 直达",
       addressLabel: "地址",
       phoneLabel: "电话",
+      regLabel: "注册编号",
+      leiLabel: "LEI",
       // 指向另一种语言
       other: { label: "EN", href: "/en", aria: "Switch to English" },
     },
@@ -37,6 +43,8 @@ export const site = {
       contactLabel: "Direct to CEO",
       addressLabel: "Address",
       phoneLabel: "Phone",
+      regLabel: "Reg. No.",
+      leiLabel: "LEI",
       other: { label: "中文", href: "/", aria: "切换到中文" },
     },
   },

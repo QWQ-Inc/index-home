@@ -35,6 +35,14 @@ export default function Landing({ lang }: { lang: Locale }) {
           </span>
           <span className="meta-label">{t.addressLabel}</span>
           <span className="meta-val">{site.address}</span>
+          <span className="meta-label">{t.regLabel}</span>
+          <span className="meta-val">{site.regNo}</span>
+          <span className="meta-label">{t.leiLabel}</span>
+          <span className="meta-val">
+            <a href={site.leiUrl} target="_blank" rel="noreferrer">
+              {site.lei}
+            </a>
+          </span>
         </div>
 
         <footer className="ft">
@@ -46,14 +54,14 @@ export default function Landing({ lang }: { lang: Locale }) {
               {links.map((l) => (
                 <a
                   key={l.type}
-                  className={l.type === "stripe" ? "brand" : undefined}
+                  className={l.type === "stripe" || l.type === "gleif" ? "brand" : undefined}
                   href={l.href}
                   target={l.type === "mail" ? undefined : "_blank"}
                   rel={l.type === "mail" ? undefined : "noreferrer"}
                   aria-label={l.label}
                   title={l.label}
                 >
-                  <Icon name={l.type} size={l.type === "stripe" ? 32 : 16} />
+                  <Icon name={l.type} size={l.type === "stripe" || l.type === "gleif" ? 32 : 16} />
                 </a>
               ))}
             </span>
