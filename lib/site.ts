@@ -13,6 +13,7 @@ export const site = {
   // 社交 / 外部链接（href 留空自动隐藏）
   links: [
     { type: "x", label: "X", href: "https://x.com/qwqinc" },
+    { type: "stripe", label: "Stripe", href: "https://stripe.com/@qwqus" },
     { type: "github", label: "GitHub", href: "" },
   ],
 
