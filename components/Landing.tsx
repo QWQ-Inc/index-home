@@ -53,7 +53,7 @@ export default function Landing({ lang }: { lang: Locale }) {
                   aria-label={l.label}
                   title={l.label}
                 >
-                  <Icon name={l.type} size={l.type === "stripe" ? 19 : 16} />
+                  <Icon name={l.type} size={l.type === "stripe" ? 32 : 16} />
                 </a>
               ))}
             </span>

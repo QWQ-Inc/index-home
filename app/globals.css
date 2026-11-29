@@ -202,10 +202,17 @@ a {
   border-color: var(--green);
 }
 
-/* 品牌彩色按钮：悬停保持白底，只换边框，避免盖住自带配色 */
+/* 品牌彩色按钮：整块实心方块，去掉外框与内边距 */
+.socials a.brand {
+  border: none;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+}
+
 .socials a.brand:hover {
-  background: #fff;
-  border-color: #635bff;
+  background: transparent;
+  transform: translateY(-2px);
 }
 
 :focus-visible {
