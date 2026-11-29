@@ -14,7 +14,7 @@ export const site = {
   links: [
     { type: "x", label: "X", href: "https://x.com/qwqinc" },
     { type: "stripe", label: "Stripe", href: "https://stripe.com/@qwqus" },
-    { type: "github", label: "GitHub", href: "" },
+    { type: "github", label: "GitHub", href: "https://github.com/QWQ-Inc" },
   ],
 
   locales: {
