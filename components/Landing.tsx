@@ -46,13 +46,14 @@ export default function Landing({ lang }: { lang: Locale }) {
               {links.map((l) => (
                 <a
                   key={l.type}
+                  className={l.type === "stripe" ? "brand" : undefined}
                   href={l.href}
                   target={l.type === "mail" ? undefined : "_blank"}
                   rel={l.type === "mail" ? undefined : "noreferrer"}
                   aria-label={l.label}
                   title={l.label}
                 >
-                  <Icon name={l.type} size={16} />
+                  <Icon name={l.type} size={l.type === "stripe" ? 19 : 16} />
                 </a>
               ))}
             </span>

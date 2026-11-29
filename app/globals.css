@@ -202,6 +202,12 @@ a {
   border-color: var(--green);
 }
 
+/* 品牌彩色按钮：悬停保持白底，只换边框，避免盖住自带配色 */
+.socials a.brand:hover {
+  background: #fff;
+  border-color: #635bff;
+}
+
 :focus-visible {
   outline: 2px solid var(--green);
   outline-offset: 2px;
