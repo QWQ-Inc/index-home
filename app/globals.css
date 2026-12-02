@@ -33,6 +33,66 @@ a {
   text-decoration: none;
 }
 
+/* ---------------- Memorial (homepage tribute) ---------------- */
+.memorial {
+  min-height: 100svh;
+  background: #f5f5f7;
+  color: #1d1d1f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(24px, 4vh, 52px) 22px clamp(48px, 9vh, 104px);
+  text-align: center;
+}
+
+.memorial-brand {
+  align-self: flex-start;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: -0.01em;
+  color: #1d1d1f;
+}
+
+.memorial-body {
+  margin: auto 0;
+  padding-top: clamp(28px, 6vh, 72px);
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.memorial-name {
+  margin: 0;
+  font-size: clamp(40px, 7vw, 72px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.memorial-dates {
+  margin: 10px 0 clamp(34px, 6vh, 54px);
+  font-size: clamp(19px, 3vw, 27px);
+  font-weight: 400;
+  color: #6e6e73;
+  font-variant-numeric: lining-nums;
+}
+
+.memorial-photo {
+  width: min(100%, 540px);
+  height: auto;
+  filter: grayscale(1);
+}
+
+.memorial-quote {
+  margin: clamp(40px, 7vh, 68px) 0 0;
+  max-width: 620px;
+  font-size: clamp(23px, 3.4vw, 33px);
+  line-height: 1.38;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
 /* ---------------- Layout ---------------- */
 .page {
   position: relative;

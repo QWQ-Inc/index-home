@@ -13,6 +13,16 @@ export const site = {
   leiUrl: "https://search.gleif.org/#/record/8945007YDXO7ENAKJC32",
   incorporation: "Incorporated in Delaware, U.S.A.",
 
+  // 首页全屏纪念 / Homepage tribute
+  tribute: {
+    name: "Warren Buffett",
+    dates: "1930—2026",
+    photo: "/warren-buffett.jpg",
+    photoAlt: "Warren Buffett",
+    quote:
+      "When you help someone in any of thousands of ways, you help the world. Kindness is costless but also priceless.",
+  },
+
   // 社交 / 外部链接（href 留空自动隐藏）
   links: [
     { type: "x", label: "X", href: "https://x.com/qwqinc" },
@@ -45,7 +55,7 @@ export const site = {
       phoneLabel: "Phone",
       regLabel: "Reg. No.",
       leiLabel: "LEI",
-      other: { label: "中文", href: "/", aria: "切换到中文" },
+      other: { label: "中文", href: "/company", aria: "切换到中文" },
     },
   },
 };
