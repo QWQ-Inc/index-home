@@ -9,8 +9,8 @@ export default function Memorial() {
           className="memorial-back"
           src="/back-to-qwq.png"
           alt={`${site.name} — back to QWQ`}
-          width={2266}
-          height={340}
+          width={2323}
+          height={339}
         />
       </a>
 
