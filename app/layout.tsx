@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { site } from "@/lib/site";
+import HashBuffett from "@/components/HashBuffett";
 
 export const metadata: Metadata = {
   title: `${site.name}`,
@@ -14,7 +15,10 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="zh-CN">
-      <body>{children}</body>
+      <body>
+        <HashBuffett />
+        {children}
+      </body>
     </html>
   );
 }
