@@ -17,7 +17,7 @@ export default function Landing({ lang }: { lang: Locale }) {
 
       <article className="card">
         <div className="lockup">
-          <span className="name">{site.name}</span>
+          <img className="logo" src="/qwq-wordmark.png" alt={site.name} width={992} height={147} />
         </div>
         {t.subName && <p className="cn-name">{t.subName}</p>}
 

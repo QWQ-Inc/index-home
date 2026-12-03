@@ -47,10 +47,13 @@ a {
 
 .memorial-brand {
   align-self: flex-start;
-  font-weight: 700;
-  font-size: 19px;
-  letter-spacing: -0.01em;
-  color: #1d1d1f;
+  display: inline-block;
+}
+
+.memorial-brand img {
+  display: block;
+  height: 22px;
+  width: auto;
 }
 
 .memorial-body {
@@ -135,6 +138,12 @@ a {
   display: inline-block;
   padding-bottom: 10px;
   border-bottom: 4px solid var(--yellow);
+}
+
+.lockup .logo {
+  display: block;
+  height: 30px;
+  width: auto;
 }
 
 .name {
