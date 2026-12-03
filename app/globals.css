@@ -50,10 +50,10 @@ a {
   display: inline-block;
 }
 
-.memorial-brand img {
+.memorial-back {
   display: block;
-  height: 22px;
-  width: auto;
+  width: min(340px, 72vw);
+  height: auto;
 }
 
 .memorial-body {

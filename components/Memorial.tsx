@@ -5,7 +5,13 @@ export default function Memorial() {
   return (
     <main className="memorial">
       <a className="memorial-brand" href="/company" aria-label={`${site.name} — back to QWQ`}>
-        <img src="/qwq-wordmark.png" alt={site.name} width={992} height={147} />
+        <img
+          className="memorial-back"
+          src="/back-to-qwq.png"
+          alt={`${site.name} — back to QWQ`}
+          width={2266}
+          height={340}
+        />
       </a>
 
       <section className="memorial-body">
