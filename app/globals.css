@@ -33,6 +33,85 @@ a {
   text-decoration: none;
 }
 
+/* ---------------- Justice (homepage advocacy) ---------------- */
+.justice {
+  min-height: 100svh;
+  background: #ffffff;
+  color: #141414;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(24px, 4vh, 52px) 22px clamp(48px, 9vh, 104px);
+  text-align: center;
+}
+
+.justice-body {
+  margin: auto 0;
+  padding-top: clamp(28px, 6vh, 72px);
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.justice-title {
+  margin: 0;
+  font-size: clamp(34px, 6vw, 66px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+.justice-sub {
+  margin: 14px 0 0;
+  font-size: clamp(16px, 2.4vw, 22px);
+  color: #555;
+  max-width: 560px;
+}
+
+.justice-photo {
+  width: min(100%, 460px);
+  height: auto;
+  margin-top: clamp(34px, 6vh, 56px);
+  filter: grayscale(1);
+}
+
+.justice-photo-ph {
+  width: min(100%, 360px);
+  aspect-ratio: 4 / 5;
+  margin-top: clamp(34px, 6vh, 56px);
+  display: grid;
+  place-items: center;
+  border: 1px dashed #c9c9c9;
+  color: #9a9a9a;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+.justice-statement {
+  margin: clamp(32px, 6vh, 56px) 0 0;
+  max-width: 600px;
+  font-size: clamp(16px, 2vw, 19px);
+  line-height: 1.9;
+  color: #262626;
+  text-align: left;
+}
+
+.justice-statement p {
+  margin: 0 0 1em;
+}
+
+.justice-statement.justice-ph,
+.justice-photo-ph {
+  color: #a0a0a0;
+}
+
+.justice-ph {
+  text-align: center;
+  color: #a0a0a0;
+  font-size: 14px;
+}
+
 /* ---------------- Memorial (homepage tribute) ---------------- */
 .memorial {
   min-height: 100svh;

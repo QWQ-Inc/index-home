@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import Memorial from "@/components/Memorial";
+import Justice from "@/components/Justice";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `${site.tribute.name}, ${site.tribute.dates}`,
-  description: `${site.tribute.name} (${site.tribute.dates})`,
+  title: site.justice.headline,
+  description: site.justice.headline,
 };
 
 export default function Home() {
-  return <Memorial />;
+  return <Justice />;
 }
