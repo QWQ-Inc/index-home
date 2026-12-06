@@ -37,6 +37,8 @@ export default function Justice() {
             声明与诉求待提供 / statement to be added
           </p>
         )}
+
+        {j.closing && <p className="justice-closing">{j.closing}</p>}
       </section>
     </main>
   );

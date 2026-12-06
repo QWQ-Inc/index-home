@@ -70,10 +70,9 @@ a {
 }
 
 .justice-photo {
-  width: min(100%, 460px);
+  width: min(100%, 420px);
   height: auto;
   margin-top: clamp(34px, 6vh, 56px);
-  filter: grayscale(1);
 }
 
 .justice-photo-ph {
@@ -90,15 +89,23 @@ a {
 
 .justice-statement {
   margin: clamp(32px, 6vh, 56px) 0 0;
-  max-width: 600px;
-  font-size: clamp(16px, 2vw, 19px);
-  line-height: 1.9;
-  color: #262626;
-  text-align: left;
+  max-width: 620px;
+  font-size: clamp(17px, 2.2vw, 21px);
+  line-height: 1.95;
+  color: #1f1f1f;
+  text-align: center;
 }
 
 .justice-statement p {
-  margin: 0 0 1em;
+  margin: 0 0 0.6em;
+}
+
+.justice-closing {
+  margin: clamp(22px, 3.5vh, 34px) 0 0;
+  font-size: clamp(20px, 2.8vw, 28px);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: #111;
 }
 
 .justice-statement.justice-ph,

@@ -29,12 +29,14 @@ export const site = {
     name: "Jacky Liang",
     headline: "Justice for Jacky Liang",
     // 一句话副标题（你方提供）
-    subline: "",
+    subline: "梁杰才",
     // 照片路径（放到 public/ 后填 "/jacky-liang.jpg" 之类；留空显示占位框）
-    photo: "",
-    photoAlt: "Jacky Liang",
+    photo: "/jacky-liang.jpg",
+    photoAlt: "梁杰才 Jacky Liang",
     // 声明 / 诉求（你方提供、核实后的文字；支持多段，每段一个字符串）
-    statement: [] as string[],
+    statement: ["让那些未成年付出代价，那不是道歉能解决的。"] as string[],
+    // 结尾口号 / 诉求
+    closing: "为梁杰才讨回公道。",
   },
 
   // 社交 / 外部链接（href 留空自动隐藏）
