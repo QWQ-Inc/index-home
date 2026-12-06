@@ -70,7 +70,7 @@ a {
 }
 
 .justice-photo {
-  width: min(100%, 420px);
+  width: min(78%, 360px);
   height: auto;
   margin-top: clamp(34px, 6vh, 56px);
 }
