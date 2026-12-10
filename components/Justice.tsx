@@ -4,7 +4,7 @@ export default function Justice() {
   const j = site.justice;
   return (
     <main className="justice">
-      <a className="memorial-brand" href="/company" aria-label={`${site.name} — back to QWQ`}>
+      <a className="memorial-brand" href="/" aria-label={`${site.name} — back to QWQ`}>
         <img
           className="memorial-back"
           src="/back-to-qwq.png"

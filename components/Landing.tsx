@@ -1,19 +1,33 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import Icon from "@/components/Icons";
-import HtmlLang from "@/components/HtmlLang";
 import { site, type Locale } from "@/lib/site";
 
-export default function Landing({ lang }: { lang: Locale }) {
+/**
+ * 公司主页：中英就地切换（点右上角按钮换语言，网址始终是 /）。
+ */
+export default function Landing({ initial = "zh" }: { initial?: Locale }) {
+  const [lang, setLang] = useState<Locale>(initial);
   const t = site.locales[lang];
+  const other: Locale = lang === "zh" ? "en" : "zh";
   const year = new Date().getFullYear();
   const links = site.links.filter((l) => l.href && l.href.trim() !== "");
 
+  useEffect(() => {
+    document.documentElement.lang = t.htmlLang;
+  }, [t.htmlLang]);
+
   return (
     <main className="page">
-      <HtmlLang lang={t.htmlLang} />
-
-      <a className="lang-switch" href={t.other.href} aria-label={t.other.aria}>
+      <button
+        className="lang-switch"
+        type="button"
+        onClick={() => setLang(other)}
+        aria-label={t.other.aria}
+      >
         {t.other.label}
-      </a>
+      </button>
 
       <article className="card">
         <div className="lockup">

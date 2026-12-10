@@ -4,7 +4,7 @@ export default function Memorial() {
   const t = site.tribute;
   return (
     <main className="memorial">
-      <a className="memorial-brand" href="/company" aria-label={`${site.name} — back to QWQ`}>
+      <a className="memorial-brand" href="/" aria-label={`${site.name} — back to QWQ`}>
         <img
           className="memorial-back"
           src="/back-to-qwq.png"
