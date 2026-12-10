@@ -47,22 +47,11 @@ export const site = {
     { type: "github", label: "GitHub", href: "https://github.com/QWQ-Inc" },
   ],
 
+  // 顺序即语言切换器的显示顺序。无浏览器匹配时默认 en。
   locales: {
-    zh: {
-      htmlLang: "zh-CN",
-      subName: "库哇库股份有限公司",
-      intro:
-        "库哇库股份有限公司（QWQ Inc.）注册于美国特拉华州，做云计算、网络和软件。如果正好是你需要的，欢迎直接联系。",
-      contactLabel: "CEO 直达",
-      addressLabel: "地址",
-      phoneLabel: "电话",
-      regLabel: "注册编号",
-      leiLabel: "LEI",
-      // 指向另一种语言
-      other: { label: "EN", href: "/en", aria: "Switch to English" },
-    },
     en: {
       htmlLang: "en",
+      switchLabel: "EN",
       subName: "",
       intro:
         "QWQ Inc. is a technology company incorporated in Delaware, U.S.A. We build cloud, networking and software. If that's what you need, reach out directly.",
@@ -71,7 +60,42 @@ export const site = {
       phoneLabel: "Phone",
       regLabel: "Reg. No.",
       leiLabel: "LEI",
-      other: { label: "中文", href: "/company", aria: "切换到中文" },
+    },
+    zh: {
+      htmlLang: "zh-CN",
+      switchLabel: "简",
+      subName: "库哇库股份有限公司",
+      intro:
+        "库哇库股份有限公司（QWQ Inc.）注册于美国特拉华州，做云计算、网络和软件。如果正好是你需要的，欢迎直接联系。",
+      contactLabel: "CEO 直达",
+      addressLabel: "地址",
+      phoneLabel: "电话",
+      regLabel: "注册编号",
+      leiLabel: "LEI",
+    },
+    "zh-Hant": {
+      htmlLang: "zh-Hant",
+      switchLabel: "繁",
+      subName: "庫哇庫股份有限公司",
+      intro:
+        "庫哇庫股份有限公司（QWQ Inc.）註冊於美國德拉瓦州，從事雲端運算、網路與軟體。如果正好是你需要的，歡迎直接聯繫。",
+      contactLabel: "CEO 直達",
+      addressLabel: "地址",
+      phoneLabel: "電話",
+      regLabel: "註冊編號",
+      leiLabel: "LEI",
+    },
+    ja: {
+      htmlLang: "ja",
+      switchLabel: "日",
+      subName: "",
+      intro:
+        "QWQ Inc. は米国デラウェア州で登記されたテクノロジー企業です。クラウド、ネットワーク、ソフトウェアを手がけています。ご入用でしたら、お気軽にご連絡ください。",
+      contactLabel: "CEO 直通",
+      addressLabel: "住所",
+      phoneLabel: "電話",
+      regLabel: "登記番号",
+      leiLabel: "LEI",
     },
   },
 };

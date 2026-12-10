@@ -5,16 +5,16 @@ import HashBuffett from "@/components/HashBuffett";
 
 export const metadata: Metadata = {
   title: `${site.name}`,
-  description: site.locales.zh.intro,
-  keywords: ["QWQ", "QWQ Inc", "库哇库", "云计算", "网络", "软件", "科技", "Delaware"],
-  openGraph: { title: site.name, description: site.locales.zh.intro, type: "website" },
+  description: site.locales.en.intro,
+  keywords: ["QWQ", "QWQ Inc", "库哇库", "cloud", "network", "software", "Delaware"],
+  openGraph: { title: site.name, description: site.locales.en.intro, type: "website" },
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="zh-CN">
+    <html lang="en">
       <body>
         <HashBuffett />
         {children}
