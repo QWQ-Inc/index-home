@@ -60,6 +60,10 @@ export const site = {
       phoneLabel: "Phone",
       regLabel: "Reg. No.",
       leiLabel: "LEI",
+      copyrightNotice:
+        "© 2026–present, QWQ Inc. or its affiliates. All rights reserved.",
+      eeo:
+        "QWQ Inc. or its affiliates is an equal opportunity employer and does not discriminate against protected veteran status, disability, or any other status protected by law. Veterans, military spouses, and individuals with disabilities are encouraged to apply. Where affiliates operate in jurisdictions outside the United States, the applicable local laws and regulations shall prevail.",
     },
     zh: {
       htmlLang: "zh-CN",
@@ -72,6 +76,9 @@ export const site = {
       phoneLabel: "电话",
       regLabel: "注册编号",
       leiLabel: "LEI",
+      copyrightNotice: "© 自2026起到现在, QWQ Inc. 或其联属公司。保留所有权利。",
+      eeo:
+        "QWQ Inc. 或其联属公司，是提供平等就业机会的雇主，不会对受保护的退伍军人身份、残障人士或其他依法受保护的身份抱有歧视。鼓励退伍军人、军人配偶和残障人士申请。对于美国以外的司法管辖区有联属公司关系的，以相关地区法律法规为准。",
     },
     "zh-Hant": {
       htmlLang: "zh-Hant",
@@ -84,6 +91,9 @@ export const site = {
       phoneLabel: "電話",
       regLabel: "註冊編號",
       leiLabel: "LEI",
+      copyrightNotice: "© 自2026年起至今，QWQ Inc. 或其聯屬公司。保留所有權利。",
+      eeo:
+        "QWQ Inc. 或其聯屬公司，是提供平等就業機會的雇主，不會因受保護的退伍軍人身分、身心障礙者或其他依法受保護的身分而有所歧視。鼓勵退伍軍人、軍人配偶及身心障礙者提出申請。對於美國以外司法管轄區有聯屬公司關係者，以當地相關法律法規為準。",
     },
     ja: {
       htmlLang: "ja",
@@ -96,6 +106,10 @@ export const site = {
       phoneLabel: "電話",
       regLabel: "登記番号",
       leiLabel: "LEI",
+      copyrightNotice:
+        "© 2026年～現在 QWQ Inc. またはその関連会社。全ての権利を留保します。",
+      eeo:
+        "QWQ Inc. またはその関連会社は、機会均等の雇用主であり、保護対象の退役軍人としての地位、障害、その他法律で保護される地位を理由とする差別を行いません。退役軍人、軍人の配偶者、および障害のある方の応募を歓迎します。米国外の法域にある関連会社については、当該地域の関連法令が適用されます。",
     },
   },
 };

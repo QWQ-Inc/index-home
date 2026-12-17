@@ -351,6 +351,25 @@ a {
   color: var(--ink-faint);
 }
 
+/* ---------------- Fine print (legal notices) ---------------- */
+.fineprint {
+  max-width: 540px;
+  margin: 18px auto 0;
+  text-align: left;
+  color: #a7a99d;
+}
+
+.fineprint p {
+  margin: 0 0 8px;
+  font-size: 11px;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+}
+
+.fineprint p:last-child {
+  margin-bottom: 0;
+}
+
 .socials {
   display: inline-flex;
   gap: 9px;

@@ -107,6 +107,11 @@ export default function Landing() {
             </span>
           )}
         </footer>
+
+        <div className="fineprint">
+          <p>{t.copyrightNotice}</p>
+          <p>{t.eeo}</p>
+        </div>
       </article>
     </main>
   );
