@@ -112,6 +112,10 @@ export default function Landing() {
           <p>{t.copyrightNotice}</p>
           <p>{t.eeo}</p>
         </div>
+
+        {process.env.NEXT_PUBLIC_COMMIT && (
+          <div className="commit">{process.env.NEXT_PUBLIC_COMMIT}</div>
+        )}
       </article>
     </main>
   );

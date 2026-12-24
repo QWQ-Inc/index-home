@@ -370,6 +370,16 @@ a {
   margin-bottom: 0;
 }
 
+.commit {
+  margin-top: 22px;
+  text-align: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: #c2c4ba;
+  user-select: all;
+}
+
 .socials {
   display: inline-flex;
   gap: 9px;
