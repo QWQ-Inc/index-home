@@ -33,4 +33,3 @@ this site's memorial/editorial use, are **NOT redistributable** under any
 license of this repository, and must be removed if you reuse the template:
 
 - `public/warren-buffett.jpg`
-- `public/jacky-liang.jpg`

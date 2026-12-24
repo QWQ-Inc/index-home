@@ -23,22 +23,6 @@ export const site = {
       "When you help someone in any of thousands of ways, you help the world. Kindness is costless but also priceless.",
   },
 
-  // 首页声援页 / Homepage advocacy
-  // 照片与声明文字请由你方提供、核实后填入；留空处会显示占位，不会编造内容。
-  justice: {
-    name: "Jacky Liang",
-    headline: "Justice for Jacky Liang",
-    // 一句话副标题（你方提供）
-    subline: "梁杰才",
-    // 照片路径（放到 public/ 后填 "/jacky-liang.jpg" 之类；留空显示占位框）
-    photo: "/jacky-liang.jpg",
-    photoAlt: "梁杰才 Jacky Liang",
-    // 声明 / 诉求（你方提供、核实后的文字；支持多段，每段一个字符串）
-    statement: ["让那些未成年付出代价，那不是道歉能解决的。"] as string[],
-    // 结尾口号 / 诉求
-    closing: "为梁杰才讨回公道。",
-  },
-
   // 社交 / 外部链接（href 留空自动隐藏）
   links: [
     { type: "x", label: "X", href: "https://x.com/qwqinc" },
