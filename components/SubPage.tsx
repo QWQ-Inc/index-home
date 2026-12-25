@@ -21,7 +21,25 @@ export default function SubPage({ slug }: { slug: string }) {
           <img className="logo" src="/qwq-wordmark.png" alt={site.name} width={992} height={147} />
         </Link>
         <h1 className="subpage-title">{title}</h1>
-        <p className="subpage-soon">{t.comingSoon}</p>
+
+        {slug === "contact" ? (
+          <div className="subpage-contact">
+            <p className="contact">
+              <span className="tag">{t.contactLabel}</span>
+              <a href={`mailto:${site.email}`}>{site.email}</a>
+            </p>
+            <div className="meta">
+              <span className="meta-label">{t.phoneLabel}</span>
+              <span className="meta-val">
+                <a href={`tel:${site.phone.replace(/[^+\d]/g, "")}`}>{site.phone}</a>
+              </span>
+              <span className="meta-label">{t.addressLabel}</span>
+              <span className="meta-val">{site.address}</span>
+            </div>
+          </div>
+        ) : (
+          <p className="subpage-soon">{t.comingSoon}</p>
+        )}
       </article>
     </main>
   );

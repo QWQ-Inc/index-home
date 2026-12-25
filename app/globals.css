@@ -523,6 +523,10 @@ a {
   color: var(--ink-faint);
 }
 
+.subpage-contact {
+  margin-top: clamp(18px, 3.5vh, 30px);
+}
+
 /* ---------------- Intro ---------------- */
 .intro {
   max-width: 460px;
