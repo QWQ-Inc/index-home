@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { toast } from "@/lib/toast";
 
 type Props = {
   value: string; // 触发处显示的文本（注册号 / LEI）
@@ -82,6 +83,7 @@ export default function InfoPopover({
       await navigator.clipboard.writeText(copyText);
       setDidCopy(true);
       setTimeout(() => setDidCopy(false), 1600);
+      toast(copiedLabel, "success");
     } catch {}
   };
 

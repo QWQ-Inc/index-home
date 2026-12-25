@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { site } from "@/lib/site";
 import HashBuffett from "@/components/HashBuffett";
+import Toaster from "@/components/Toaster";
 
 export const metadata: Metadata = {
   title: `${site.name}`,
@@ -18,6 +19,7 @@ export default function RootLayout({
       <body>
         <HashBuffett />
         {children}
+        <Toaster />
       </body>
     </html>
   );
