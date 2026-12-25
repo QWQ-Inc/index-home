@@ -691,6 +691,33 @@ a {
   border-radius: 6px;
 }
 
+.regpop-trigger-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.95em;
+  letter-spacing: 0.02em;
+}
+
+.regpop-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 4px 2px 2px;
+}
+
+.regpop-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+  word-break: break-all;
+}
+
+.regpop-desc {
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+
 .regpop-actions {
   display: flex;
   align-items: center;

@@ -71,6 +71,10 @@ export const site = {
       regVerify: "Look up on Delaware.gov",
       regCopy: "Copy file no. & name",
       regCopied: "Copied",
+      leiPopTitle: "Legal Entity Identifier",
+      leiPopDesc: "Registered to QWQ INC. · via GLEIF",
+      leiVerify: "View GLEIF record",
+      leiCopy: "Copy LEI",
       menuLabel: "Menu",
       closeLabel: "Close",
       groupTitles: {
@@ -118,6 +122,10 @@ export const site = {
       regVerify: "前往特拉华州政府查询",
       regCopy: "复制档案编号与名称",
       regCopied: "已复制",
+      leiPopTitle: "法人机构识别编码（LEI）",
+      leiPopDesc: "登记主体：QWQ INC. · 数据来源 GLEIF",
+      leiVerify: "查看 GLEIF 记录",
+      leiCopy: "复制 LEI",
       menuLabel: "菜单",
       closeLabel: "关闭",
       groupTitles: {
@@ -163,6 +171,10 @@ export const site = {
       regVerify: "前往德拉瓦州政府查詢",
       regCopy: "複製檔案編號與名稱",
       regCopied: "已複製",
+      leiPopTitle: "法人機構識別編碼（LEI）",
+      leiPopDesc: "登記主體：QWQ INC. · 資料來源 GLEIF",
+      leiVerify: "查看 GLEIF 記錄",
+      leiCopy: "複製 LEI",
       menuLabel: "選單",
       closeLabel: "關閉",
       groupTitles: {
@@ -208,6 +220,10 @@ export const site = {
       regVerify: "デラウェア州政府で照会",
       regCopy: "登記番号と名称をコピー",
       regCopied: "コピーしました",
+      leiPopTitle: "取引主体識別子（LEI）",
+      leiPopDesc: "登記主体：QWQ INC. · 出典 GLEIF",
+      leiVerify: "GLEIF の記録を見る",
+      leiCopy: "LEI をコピー",
       menuLabel: "メニュー",
       closeLabel: "閉じる",
       groupTitles: {

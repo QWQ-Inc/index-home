@@ -3,7 +3,7 @@
 import Icon from "@/components/Icons";
 import NavMenu from "@/components/NavMenu";
 import LangSwitch from "@/components/LangSwitch";
-import RegPopover from "@/components/RegPopover";
+import InfoPopover from "@/components/InfoPopover";
 import { site } from "@/lib/site";
 import { useLocale, buildGroups } from "@/lib/locale";
 
@@ -41,19 +41,32 @@ export default function Landing() {
           <span className="meta-val">{site.address}</span>
           <span className="meta-label">{t.regLabel}</span>
           <span className="meta-val">
-            <RegPopover
+            <InfoPopover
+              value={site.regNo}
               title={t.regPopTitle}
+              image={site.regImage}
               imageAlt={t.regImageAlt}
-              verify={t.regVerify}
-              copy={t.regCopy}
-              copied={t.regCopied}
+              copyText={`QWQ INC. ${site.regNo}`}
+              copyLabel={t.regCopy}
+              copiedLabel={t.regCopied}
+              verifyHref={site.regSearchUrl}
+              verifyLabel={t.regVerify}
             />
           </span>
           <span className="meta-label">{t.leiLabel}</span>
           <span className="meta-val">
-            <a href={site.leiUrl} target="_blank" rel="noreferrer">
-              {site.lei}
-            </a>
+            <InfoPopover
+              value={site.lei}
+              mono
+              title={t.leiPopTitle}
+              code={site.lei}
+              desc={t.leiPopDesc}
+              copyText={site.lei}
+              copyLabel={t.leiCopy}
+              copiedLabel={t.regCopied}
+              verifyHref={site.leiUrl}
+              verifyLabel={t.leiVerify}
+            />
           </span>
         </div>
 

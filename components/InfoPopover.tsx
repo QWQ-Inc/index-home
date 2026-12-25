@@ -1,25 +1,43 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { site } from "@/lib/site";
 
 type Props = {
+  value: string; // 触发处显示的文本（注册号 / LEI）
   title: string;
-  imageAlt: string;
-  verify: string;
-  copy: string;
-  copied: string;
+  copyText: string;
+  copyLabel: string;
+  copiedLabel: string;
+  verifyHref: string;
+  verifyLabel: string;
+  // 图片版（如 Delaware 实体详情）
+  image?: string;
+  imageAlt?: string;
+  // 文字版（如 LEI 代码 + 说明）
+  code?: string;
+  desc?: string;
+  mono?: boolean; // 触发处用等宽字体（LEI 较长）
 };
 
-export default function RegPopover({ title, imageAlt, verify, copy, copied }: Props) {
+export default function InfoPopover({
+  value,
+  title,
+  copyText,
+  copyLabel,
+  copiedLabel,
+  verifyHref,
+  verifyLabel,
+  image,
+  imageAlt,
+  code,
+  desc,
+  mono,
+}: Props) {
   const [hover, setHover] = useState(false);
   const [pinned, setPinned] = useState(false);
   const [didCopy, setDidCopy] = useState(false);
   const wrapRef = useRef<HTMLSpanElement>(null);
   const open = hover || pinned;
-
-  // 复制内容：实体名称 + 档案编号（便于到州政府页粘贴查询）
-  const copyText = `QWQ INC. ${site.regNo}`;
 
   useEffect(() => {
     if (!pinned) return;
@@ -57,14 +75,14 @@ export default function RegPopover({ title, imageAlt, verify, copy, copied }: Pr
     >
       <button
         type="button"
-        className="regpop-trigger"
+        className={mono ? "regpop-trigger regpop-trigger-mono" : "regpop-trigger"}
         aria-expanded={open}
         aria-label={title}
         onClick={() => setPinned((v) => !v)}
         onFocus={() => setHover(true)}
         onBlur={() => setHover(false)}
       >
-        {site.regNo}
+        {value}
         <svg className="regpop-i" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="2" />
           <circle cx="12" cy="8" r="1.3" fill="currentColor" />
@@ -75,22 +93,26 @@ export default function RegPopover({ title, imageAlt, verify, copy, copied }: Pr
       {open && (
         <span className="regpop-card" role="dialog" aria-label={title}>
           <span className="regpop-head">{title}</span>
-          <img className="regpop-img" src={site.regImage} alt={imageAlt} />
+
+          {image ? (
+            <img className="regpop-img" src={image} alt={imageAlt} />
+          ) : (
+            <span className="regpop-text">
+              {code && <span className="regpop-code">{code}</span>}
+              {desc && <span className="regpop-desc">{desc}</span>}
+            </span>
+          )}
+
           <span className="regpop-actions">
             <button type="button" className="regpop-copy" onClick={doCopy}>
               <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="9" y="9" width="11" height="11" rx="1.5" fill="none" stroke="currentColor" strokeWidth="2" />
                 <path d="M5 15V5a1 1 0 0 1 1-1h10" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
               </svg>
-              {didCopy ? copied : copy}
+              {didCopy ? copiedLabel : copyLabel}
             </button>
-            <a
-              className="regpop-verify"
-              href={site.regSearchUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {verify}
+            <a className="regpop-verify" href={verifyHref} target="_blank" rel="noreferrer">
+              {verifyLabel}
               <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
