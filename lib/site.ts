@@ -102,8 +102,8 @@ export const site = {
         ] as string[],
         business: [
           "QWQ runs two main product lines — an AI model gateway and a cloud DevOps platform — covering the whole path from calling a model to shipping and operating it.",
-          "[TokenEnigma (ai.qwq.us)](https://ai.qwq.us) — a unified interface for AI models: call Claude, GPT, Gemini and more with a single API key, with multi-provider routing, automatic failover and usage-based billing.",
-          "[StackEnigma (se.qwq.us)](https://se.qwq.us) — your AI DevOps engineer: deploy, debug and check up in a sentence. It reads your code, detects the language and framework, and ships on push with no Dockerfile — across major clouds or any Linux server.",
+          "[TokenEnigma (ai.qwq.us)](https://ai.qwq.us) — a unified interface for AI models: call Claude, GPT, Gemini and 25+ models with a single API key, with multi-provider routing, automatic failover and usage-based billing, from as low as 35.7% of official pricing (see ai.qwq.us for current details).",
+          "[StackEnigma (se.qwq.us)](https://se.qwq.us) — your AI DevOps engineer: deploy, debug and check up in a sentence. It reads your code, detects the language and framework, and ships on push with no Dockerfile — across major clouds or any Linux server (currently in invite-only testing; see the site for current status).",
           "Want to know more about either line? Reach out to us directly.",
         ] as string[],
         investors: [] as string[],
@@ -161,8 +161,8 @@ export const site = {
         ] as string[],
         business: [
           "QWQ 目前围绕两条主要产品线展开：AI 模型网关与云 DevOps 平台，覆盖从调用模型到部署运维的完整链路。",
-          "[TokenEnigma（ai.qwq.us）](https://ai.qwq.us) —— 统一的 AI 模型接口：一把 API Key 即可调用 Claude、GPT、Gemini 等多家模型，支持多上游路由、自动故障转移与按量计费。",
-          "[StackEnigma（se.qwq.us）](https://se.qwq.us) —— 你的 AI DevOps 工程师：一句话完成部署、调试与巡检；读代码自动识别语言与框架，推送即部署、无需 Dockerfile，可接入各家云或任意 Linux 服务器。",
+          "[TokenEnigma（ai.qwq.us）](https://ai.qwq.us) —— 统一的 AI 模型接口：一把 API Key 即可调用 Claude、GPT、Gemini 等 25+ 模型，支持多上游路由、自动故障转移与按量计费，价格低至官方价 3.57 折（具体以 ai.qwq.us 页面为准）。",
+          "[StackEnigma（se.qwq.us）](https://se.qwq.us) —— 你的 AI DevOps 工程师：一句话完成部署、调试与巡检；读代码自动识别语言与框架，推送即部署、无需 Dockerfile，可接入各家云或任意 Linux 服务器（目前邀请制测试中，以页面实际为准）。",
           "想进一步了解某条产品线，欢迎直接联系我们。",
         ] as string[],
         investors: [] as string[],
@@ -219,8 +219,8 @@ export const site = {
         ] as string[],
         business: [
           "QWQ 目前圍繞兩條主要產品線展開：AI 模型閘道與雲端 DevOps 平台，涵蓋從呼叫模型到部署維運的完整流程。",
-          "[TokenEnigma（ai.qwq.us）](https://ai.qwq.us) —— 統一的 AI 模型介面：一把 API Key 即可呼叫 Claude、GPT、Gemini 等多家模型，支援多上游路由、自動容錯移轉與用量計費。",
-          "[StackEnigma（se.qwq.us）](https://se.qwq.us) —— 你的 AI DevOps 工程師：一句話完成部署、除錯與巡檢；讀取程式碼自動辨識語言與框架，推送即部署、免 Dockerfile，可接入各家雲端或任意 Linux 伺服器。",
+          "[TokenEnigma（ai.qwq.us）](https://ai.qwq.us) —— 統一的 AI 模型介面：一把 API Key 即可呼叫 Claude、GPT、Gemini 等 25+ 模型，支援多上游路由、自動容錯移轉與用量計費，價格低至官方價 3.57 折（實際以 ai.qwq.us 頁面為準）。",
+          "[StackEnigma（se.qwq.us）](https://se.qwq.us) —— 你的 AI DevOps 工程師：一句話完成部署、除錯與巡檢；讀取程式碼自動辨識語言與框架，推送即部署、免 Dockerfile，可接入各家雲端或任意 Linux 伺服器（目前邀請制測試中，實際以頁面為準）。",
           "想進一步了解某條產品線，歡迎直接聯絡我們。",
         ] as string[],
         investors: [] as string[],
@@ -277,8 +277,8 @@ export const site = {
         ] as string[],
         business: [
           "QWQ は主に 2 つのプロダクトライン——AI モデルゲートウェイとクラウド DevOps プラットフォーム——を展開し、モデルの呼び出しからデプロイ・運用までをカバーします。",
-          "[TokenEnigma（ai.qwq.us）](https://ai.qwq.us) —— AI モデルの統一インターフェース。1 つの API キーで Claude・GPT・Gemini などを呼び出し、マルチプロバイダールーティング、自動フェイルオーバー、従量課金に対応。",
-          "[StackEnigma（se.qwq.us）](https://se.qwq.us) —— あなたの AI DevOps エンジニア。一文でデプロイ・デバッグ・点検。コードを読み取って言語とフレームワークを自動判別し、Dockerfile なしでプッシュするだけでデプロイ。各種クラウドや任意の Linux サーバーに接続できます。",
+          "[TokenEnigma（ai.qwq.us）](https://ai.qwq.us) —— AI モデルの統一インターフェース。1 つの API キーで Claude・GPT・Gemini など 25+ のモデルを呼び出し、マルチプロバイダールーティング、自動フェイルオーバー、従量課金に対応。料金は公式価格の最大 35.7%（最新は ai.qwq.us をご確認ください）。",
+          "[StackEnigma（se.qwq.us）](https://se.qwq.us) —— あなたの AI DevOps エンジニア。一文でデプロイ・デバッグ・点検。コードを読み取って言語とフレームワークを自動判別し、Dockerfile なしでプッシュするだけでデプロイ。各種クラウドや任意の Linux サーバーに接続できます（現在は招待制テスト中。最新状況はサイトをご確認ください）。",
           "いずれかのラインについて詳しく知りたい場合は、お気軽にお問い合わせください。",
         ] as string[],
         investors: [] as string[],
