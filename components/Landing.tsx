@@ -117,7 +117,16 @@ export default function Landing() {
         </div>
 
         {process.env.NEXT_PUBLIC_COMMIT && (
-          <div className="commit">{process.env.NEXT_PUBLIC_COMMIT}</div>
+          <div className="commit">
+            <a
+              href={`${site.repoUrl}/commit/${process.env.NEXT_PUBLIC_COMMIT}`}
+              target="_blank"
+              rel="noreferrer"
+              title={`commit ${process.env.NEXT_PUBLIC_COMMIT}`}
+            >
+              {process.env.NEXT_PUBLIC_COMMIT.slice(0, 6)}
+            </a>
+          </div>
         )}
       </article>
     </main>

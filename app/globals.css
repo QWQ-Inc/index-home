@@ -495,7 +495,15 @@ a {
   font-size: 10px;
   letter-spacing: 0.1em;
   color: #c2c4ba;
-  user-select: all;
+}
+
+.commit a {
+  color: inherit;
+  transition: color 0.18s;
+}
+
+.commit a:hover {
+  color: var(--green);
 }
 
 .socials {

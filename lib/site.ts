@@ -12,6 +12,7 @@ export const site = {
   lei: "8945007YDXO7ENAKJC32",
   leiUrl: "https://search.gleif.org/#/record/8945007YDXO7ENAKJC32",
   incorporation: "Incorporated in Delaware, U.S.A.",
+  repoUrl: "https://github.com/QWQ-Inc/index-home",
 
   // 首页全屏纪念 / Homepage tribute
   tribute: {
