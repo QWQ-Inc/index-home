@@ -13,6 +13,9 @@ export const site = {
   leiUrl: "https://search.gleif.org/#/record/8945007YDXO7ENAKJC32",
   incorporation: "Incorporated in Delaware, U.S.A.",
   repoUrl: "https://github.com/QWQ-Inc/index-home",
+  // 注册信息弹窗：实体详情截图 + 指向特拉华州政府实体查询页的链接
+  regImage: "/delaware-entity.png",
+  regSearchUrl: "https://icis.corp.delaware.gov/ecorp/entitysearch/NameSearch.aspx",
 
   // 首页全屏纪念 / Homepage tribute
   tribute: {
@@ -63,6 +66,11 @@ export const site = {
       phoneLabel: "Phone",
       regLabel: "Reg. No.",
       leiLabel: "LEI",
+      regPopTitle: "Company registration",
+      regImageAlt: "Delaware entity details for QWQ INC.",
+      regVerify: "Look up on Delaware.gov",
+      regCopy: "Copy file no. & name",
+      regCopied: "Copied",
       menuLabel: "Menu",
       closeLabel: "Close",
       groupTitles: {
@@ -105,6 +113,11 @@ export const site = {
       phoneLabel: "电话",
       regLabel: "注册编号",
       leiLabel: "LEI",
+      regPopTitle: "公司注册信息",
+      regImageAlt: "QWQ INC. 的特拉华州实体档案详情",
+      regVerify: "前往特拉华州政府查询",
+      regCopy: "复制档案编号与名称",
+      regCopied: "已复制",
       menuLabel: "菜单",
       closeLabel: "关闭",
       groupTitles: {
@@ -145,6 +158,11 @@ export const site = {
       phoneLabel: "電話",
       regLabel: "註冊編號",
       leiLabel: "LEI",
+      regPopTitle: "公司註冊資訊",
+      regImageAlt: "QWQ INC. 的德拉瓦州實體檔案詳情",
+      regVerify: "前往德拉瓦州政府查詢",
+      regCopy: "複製檔案編號與名稱",
+      regCopied: "已複製",
       menuLabel: "選單",
       closeLabel: "關閉",
       groupTitles: {
@@ -185,6 +203,11 @@ export const site = {
       phoneLabel: "電話",
       regLabel: "登記番号",
       leiLabel: "LEI",
+      regPopTitle: "会社登記情報",
+      regImageAlt: "QWQ INC. のデラウェア州エンティティ詳細",
+      regVerify: "デラウェア州政府で照会",
+      regCopy: "登記番号と名称をコピー",
+      regCopied: "コピーしました",
       menuLabel: "メニュー",
       closeLabel: "閉じる",
       groupTitles: {

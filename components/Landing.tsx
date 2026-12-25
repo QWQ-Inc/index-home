@@ -3,6 +3,7 @@
 import Icon from "@/components/Icons";
 import NavMenu from "@/components/NavMenu";
 import LangSwitch from "@/components/LangSwitch";
+import RegPopover from "@/components/RegPopover";
 import { site } from "@/lib/site";
 import { useLocale, buildGroups } from "@/lib/locale";
 
@@ -39,7 +40,15 @@ export default function Landing() {
           <span className="meta-label">{t.addressLabel}</span>
           <span className="meta-val">{site.address}</span>
           <span className="meta-label">{t.regLabel}</span>
-          <span className="meta-val">{site.regNo}</span>
+          <span className="meta-val">
+            <RegPopover
+              title={t.regPopTitle}
+              imageAlt={t.regImageAlt}
+              verify={t.regVerify}
+              copy={t.regCopy}
+              copied={t.regCopied}
+            />
+          </span>
           <span className="meta-label">{t.leiLabel}</span>
           <span className="meta-val">
             <a href={site.leiUrl} target="_blank" rel="noreferrer">
