@@ -42,7 +42,7 @@ export default function Landing() {
 
   return (
     <main className="page">
-      <NavMenu items={t.nav} menuLabel={t.menuLabel} closeLabel={t.closeLabel} />
+      <NavMenu groups={t.nav} menuLabel={t.menuLabel} closeLabel={t.closeLabel} />
 
       <div className="lang-switch" role="group" aria-label="Language">
         {LOCALES.map((l) => (

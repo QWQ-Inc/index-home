@@ -48,12 +48,9 @@ export const site = {
       menuLabel: "Menu",
       closeLabel: "Close",
       nav: [
-        "About Us",
-        "Business Overview",
-        "Investor Relations",
-        "Media Resources",
-        "Integrity & Compliance",
-        "Contact",
+        { title: "Company", items: ["About Us", "Business Overview"] },
+        { title: "Investors & Media", items: ["Investor Relations", "Media Resources"] },
+        { title: "Compliance & Contact", items: ["Integrity & Compliance", "Contact"] },
       ],
       copyrightNotice:
         "© 2026–present, QWQ Inc. or its affiliates. All rights reserved.",
@@ -73,7 +70,11 @@ export const site = {
       leiLabel: "LEI",
       menuLabel: "菜单",
       closeLabel: "关闭",
-      nav: ["关于我们", "业务概览", "投资者关系", "媒体资源", "廉政合规", "联系方式"],
+      nav: [
+        { title: "公司", items: ["关于我们", "业务概览"] },
+        { title: "投资者与媒体", items: ["投资者关系", "媒体资源"] },
+        { title: "合规与联系", items: ["廉政合规", "联系方式"] },
+      ],
       copyrightNotice: "© 自2026起到现在, QWQ Inc. 或其联属公司。保留所有权利。",
       eeo:
         "QWQ Inc. 或其联属公司，是提供平等就业机会的雇主，不会对受保护的退伍军人身份、残障人士或其他依法受保护的身份抱有歧视。鼓励退伍军人、军人配偶和残障人士申请。对于美国以外的司法管辖区有联属公司关系的，以相关地区法律法规为准。",
@@ -91,7 +92,11 @@ export const site = {
       leiLabel: "LEI",
       menuLabel: "選單",
       closeLabel: "關閉",
-      nav: ["關於我們", "業務概覽", "投資者關係", "媒體資源", "廉政合規", "聯絡方式"],
+      nav: [
+        { title: "公司", items: ["關於我們", "業務概覽"] },
+        { title: "投資者與媒體", items: ["投資者關係", "媒體資源"] },
+        { title: "合規與聯絡", items: ["廉政合規", "聯絡方式"] },
+      ],
       copyrightNotice: "© 自2026年起至今，QWQ Inc. 或其聯屬公司。保留所有權利。",
       eeo:
         "QWQ Inc. 或其聯屬公司，是提供平等就業機會的雇主，不會因受保護的退伍軍人身分、身心障礙者或其他依法受保護的身分而有所歧視。鼓勵退伍軍人、軍人配偶及身心障礙者提出申請。對於美國以外司法管轄區有聯屬公司關係者，以當地相關法律法規為準。",
@@ -109,7 +114,11 @@ export const site = {
       leiLabel: "LEI",
       menuLabel: "メニュー",
       closeLabel: "閉じる",
-      nav: ["会社概要", "事業概要", "投資家情報", "メディア", "コンプライアンス", "お問い合わせ"],
+      nav: [
+        { title: "会社", items: ["会社概要", "事業概要"] },
+        { title: "投資家・メディア", items: ["投資家情報", "メディア"] },
+        { title: "コンプライアンス・連絡", items: ["コンプライアンス", "お問い合わせ"] },
+      ],
       copyrightNotice:
         "© 2026年～現在 QWQ Inc. またはその関連会社。全ての権利を留保します。",
       eeo:
