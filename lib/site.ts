@@ -41,6 +41,14 @@ export const site = {
     { code: "ja", native: "日本語", name: "Japanese" },
   ],
 
+  // 菜单结构（语言无关）：分区 id + 每区的页面 slug。slug 即路由 /<slug>。
+  // 分区标题见各 locale 的 groupTitles；页面标题见 pageTitles。
+  navStructure: [
+    { id: "company", items: ["about", "business"] },
+    { id: "investorsMedia", items: ["investors", "media"] },
+    { id: "complianceContact", items: ["compliance", "contact"] },
+  ],
+
   // 顺序即语言切换器的显示顺序。无浏览器匹配时默认 en。
   locales: {
     en: {
@@ -57,11 +65,20 @@ export const site = {
       leiLabel: "LEI",
       menuLabel: "Menu",
       closeLabel: "Close",
-      nav: [
-        { title: "Company", items: ["About Us", "Business Overview"] },
-        { title: "Investors & Media", items: ["Investor Relations", "Media Resources"] },
-        { title: "Compliance & Contact", items: ["Integrity & Compliance", "Contact"] },
-      ],
+      groupTitles: {
+        company: "Company",
+        investorsMedia: "Investors & Media",
+        complianceContact: "Compliance & Contact",
+      },
+      pageTitles: {
+        about: "About Us",
+        business: "Business Overview",
+        investors: "Investor Relations",
+        media: "Media Resources",
+        compliance: "Integrity & Compliance",
+        contact: "Contact",
+      },
+      comingSoon: "This section is coming soon.",
       copyrightNotice:
         "© 2026–present, QWQ Inc. or its affiliates. All rights reserved.",
       eeo:
@@ -81,11 +98,20 @@ export const site = {
       leiLabel: "LEI",
       menuLabel: "菜单",
       closeLabel: "关闭",
-      nav: [
-        { title: "公司", items: ["关于我们", "业务概览"] },
-        { title: "投资者与媒体", items: ["投资者关系", "媒体资源"] },
-        { title: "合规与联系", items: ["廉政合规", "联系方式"] },
-      ],
+      groupTitles: {
+        company: "公司",
+        investorsMedia: "投资者与媒体",
+        complianceContact: "合规与联系",
+      },
+      pageTitles: {
+        about: "关于我们",
+        business: "业务概览",
+        investors: "投资者关系",
+        media: "媒体资源",
+        compliance: "廉政合规",
+        contact: "联系方式",
+      },
+      comingSoon: "本栏目内容建设中。",
       copyrightNotice: "© 自2026起到现在, QWQ Inc. 或其联属公司。保留所有权利。",
       eeo:
         "QWQ Inc. 或其联属公司，是提供平等就业机会的雇主，不会对受保护的退伍军人身份、残障人士或其他依法受保护的身份抱有歧视。鼓励退伍军人、军人配偶和残障人士申请。对于美国以外的司法管辖区有联属公司关系的，以相关地区法律法规为准。",
@@ -104,11 +130,20 @@ export const site = {
       leiLabel: "LEI",
       menuLabel: "選單",
       closeLabel: "關閉",
-      nav: [
-        { title: "公司", items: ["關於我們", "業務概覽"] },
-        { title: "投資者與媒體", items: ["投資者關係", "媒體資源"] },
-        { title: "合規與聯絡", items: ["廉政合規", "聯絡方式"] },
-      ],
+      groupTitles: {
+        company: "公司",
+        investorsMedia: "投資者與媒體",
+        complianceContact: "合規與聯絡",
+      },
+      pageTitles: {
+        about: "關於我們",
+        business: "業務概覽",
+        investors: "投資者關係",
+        media: "媒體資源",
+        compliance: "廉政合規",
+        contact: "聯絡方式",
+      },
+      comingSoon: "本欄目內容建置中。",
       copyrightNotice: "© 自2026年起至今，QWQ Inc. 或其聯屬公司。保留所有權利。",
       eeo:
         "QWQ Inc. 或其聯屬公司，是提供平等就業機會的雇主，不會因受保護的退伍軍人身分、身心障礙者或其他依法受保護的身分而有所歧視。鼓勵退伍軍人、軍人配偶及身心障礙者提出申請。對於美國以外司法管轄區有聯屬公司關係者，以當地相關法律法規為準。",
@@ -127,11 +162,20 @@ export const site = {
       leiLabel: "LEI",
       menuLabel: "メニュー",
       closeLabel: "閉じる",
-      nav: [
-        { title: "会社", items: ["会社概要", "事業概要"] },
-        { title: "投資家・メディア", items: ["投資家情報", "メディア"] },
-        { title: "コンプライアンス・連絡", items: ["コンプライアンス", "お問い合わせ"] },
-      ],
+      groupTitles: {
+        company: "会社",
+        investorsMedia: "投資家・メディア",
+        complianceContact: "コンプライアンス・連絡",
+      },
+      pageTitles: {
+        about: "会社概要",
+        business: "事業概要",
+        investors: "投資家情報",
+        media: "メディア",
+        compliance: "コンプライアンス",
+        contact: "お問い合わせ",
+      },
+      comingSoon: "このセクションは準備中です。",
       copyrightNotice:
         "© 2026年～現在 QWQ Inc. またはその関連会社。全ての権利を留保します。",
       eeo:
@@ -142,3 +186,6 @@ export const site = {
 
 export type Locale = keyof typeof site.locales;
 export type SiteLink = (typeof site.links)[number];
+
+// 所有子页面 slug（供路由静态生成与校验）。
+export const pageSlugs: string[] = site.navStructure.flatMap((g) => g.items);

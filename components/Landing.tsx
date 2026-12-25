@@ -1,47 +1,20 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import Icon from "@/components/Icons";
 import NavMenu from "@/components/NavMenu";
 import LangSwitch from "@/components/LangSwitch";
-import { site, type Locale } from "@/lib/site";
-
-/** 根据浏览器语言选择；无匹配默认英文。 */
-function detectLocale(): Locale {
-  if (typeof navigator === "undefined") return "en";
-  const prefs =
-    navigator.languages && navigator.languages.length
-      ? navigator.languages
-      : [navigator.language];
-  for (const raw of prefs) {
-    const l = (raw || "").toLowerCase();
-    if (l.startsWith("ja")) return "ja";
-    if (l.startsWith("zh")) {
-      return /(^zh-(hant|tw|hk|mo))|hant|tw|hk|mo/.test(l) ? "zh-Hant" : "zh";
-    }
-    if (l.startsWith("en")) return "en";
-  }
-  return "en";
-}
+import { site } from "@/lib/site";
+import { useLocale, buildGroups } from "@/lib/locale";
 
 export default function Landing() {
-  // 服务端与首次客户端渲染都用 en，挂载后再按浏览器语言切换（避免 hydration 不一致）。
-  const [lang, setLang] = useState<Locale>("en");
+  const [lang, setLang] = useLocale();
   const t = site.locales[lang];
   const year = new Date().getFullYear();
   const links = site.links.filter((l) => l.href && l.href.trim() !== "");
 
-  useEffect(() => {
-    setLang(detectLocale());
-  }, []);
-
-  useEffect(() => {
-    document.documentElement.lang = t.htmlLang;
-  }, [t.htmlLang]);
-
   return (
     <main className="page">
-      <NavMenu groups={t.nav} menuLabel={t.menuLabel} closeLabel={t.closeLabel} />
+      <NavMenu groups={buildGroups(lang)} menuLabel={t.menuLabel} closeLabel={t.closeLabel} />
 
       <LangSwitch lang={lang} onChange={setLang} label={t.langLabel} />
 

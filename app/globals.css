@@ -501,6 +501,28 @@ a {
   color: var(--ink-faint);
 }
 
+/* ---------------- Sub pages (stub) ---------------- */
+.subpage-card {
+  width: 100%;
+  max-width: 620px;
+  text-align: center;
+}
+
+.subpage-title {
+  margin: clamp(28px, 5vh, 44px) 0 12px;
+  font-size: clamp(30px, 5vw, 50px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.subpage-soon {
+  margin: 0;
+  font-size: 15px;
+  color: var(--ink-faint);
+}
+
 /* ---------------- Intro ---------------- */
 .intro {
   max-width: 460px;

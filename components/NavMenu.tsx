@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useState, type CSSProperties } from "react";
-
-type NavGroup = { title: string; items: string[] };
+import Link from "next/link";
+import type { NavGroup } from "@/lib/locale";
 
 type Props = {
   groups: NavGroup[];
@@ -75,15 +75,15 @@ export default function NavMenu({ groups, menuLabel, closeLabel }: Props) {
                   {g.title}
                 </h2>
                 <ul>
-                  {g.items.map((label) => (
-                    <li key={label} style={{ "--i": order++ } as CSSProperties}>
-                      <button
-                        type="button"
+                  {g.items.map((item) => (
+                    <li key={item.slug} style={{ "--i": order++ } as CSSProperties}>
+                      <Link
+                        href={`/${item.slug}`}
                         className="menu-item"
                         onClick={() => setOpen(false)}
                       >
-                        {label}
-                      </button>
+                        {item.label}
+                      </Link>
                     </li>
                   ))}
                 </ul>
