@@ -527,6 +527,23 @@ a {
   margin-top: clamp(18px, 3.5vh, 30px);
 }
 
+.subpage-body {
+  margin: clamp(18px, 3.5vh, 30px) auto 0;
+  max-width: 540px;
+  text-align: center;
+}
+
+.subpage-body p {
+  margin: 0 0 1em;
+  font-size: 17px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+}
+
+.subpage-body p:last-child {
+  margin-bottom: 0;
+}
+
 /* ---------------- Intro ---------------- */
 .intro {
   max-width: 460px;

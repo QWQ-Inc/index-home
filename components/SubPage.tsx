@@ -10,6 +10,7 @@ export default function SubPage({ slug }: { slug: string }) {
   const [lang, setLang] = useLocale();
   const t = site.locales[lang];
   const title = t.pageTitles[slug as keyof typeof t.pageTitles];
+  const body = (t.pageBody as Record<string, string[]>)[slug] ?? [];
 
   return (
     <main className="page subpage">
@@ -36,6 +37,12 @@ export default function SubPage({ slug }: { slug: string }) {
               <span className="meta-label">{t.addressLabel}</span>
               <span className="meta-val">{site.address}</span>
             </div>
+          </div>
+        ) : body.length > 0 ? (
+          <div className="subpage-body">
+            {body.map((para, i) => (
+              <p key={i}>{para}</p>
+            ))}
           </div>
         ) : (
           <p className="subpage-soon">{t.comingSoon}</p>

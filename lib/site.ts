@@ -79,6 +79,15 @@ export const site = {
         contact: "Contact",
       },
       comingSoon: "This section is coming soon.",
+      // 子页正文：每页一个“段落数组”，一段一个字符串。留空 [] = 显示 comingSoon。
+      // 示例：about: ["QWQ Inc. builds cloud, networking and software.", "Founded in 2026 in Delaware."],
+      pageBody: {
+        about: [] as string[],
+        business: [] as string[],
+        investors: [] as string[],
+        media: [] as string[],
+        compliance: [] as string[],
+      },
       copyrightNotice:
         "© 2026–present, QWQ Inc. or its affiliates. All rights reserved.",
       eeo:
@@ -112,6 +121,14 @@ export const site = {
         contact: "联系方式",
       },
       comingSoon: "本栏目内容建设中。",
+      // 子页正文：每页一个“段落数组”，一段一个字符串。留空 [] = 显示 comingSoon。
+      pageBody: {
+        about: [] as string[],
+        business: [] as string[],
+        investors: [] as string[],
+        media: [] as string[],
+        compliance: [] as string[],
+      },
       copyrightNotice: "© 自2026起到现在, QWQ Inc. 或其联属公司。保留所有权利。",
       eeo:
         "QWQ Inc. 或其联属公司，是提供平等就业机会的雇主，不会对受保护的退伍军人身份、残障人士或其他依法受保护的身份抱有歧视。鼓励退伍军人、军人配偶和残障人士申请。对于美国以外的司法管辖区有联属公司关系的，以相关地区法律法规为准。",
@@ -144,6 +161,14 @@ export const site = {
         contact: "聯絡方式",
       },
       comingSoon: "本欄目內容建置中。",
+      // 子頁正文：每頁一個「段落陣列」，一段一個字串。留空 [] = 顯示 comingSoon。
+      pageBody: {
+        about: [] as string[],
+        business: [] as string[],
+        investors: [] as string[],
+        media: [] as string[],
+        compliance: [] as string[],
+      },
       copyrightNotice: "© 自2026年起至今，QWQ Inc. 或其聯屬公司。保留所有權利。",
       eeo:
         "QWQ Inc. 或其聯屬公司，是提供平等就業機會的雇主，不會因受保護的退伍軍人身分、身心障礙者或其他依法受保護的身分而有所歧視。鼓勵退伍軍人、軍人配偶及身心障礙者提出申請。對於美國以外司法管轄區有聯屬公司關係者，以當地相關法律法規為準。",
@@ -176,6 +201,14 @@ export const site = {
         contact: "お問い合わせ",
       },
       comingSoon: "このセクションは準備中です。",
+      // 子ページ本文：各ページを「段落の配列」で。空 [] の場合は comingSoon を表示。
+      pageBody: {
+        about: [] as string[],
+        business: [] as string[],
+        investors: [] as string[],
+        media: [] as string[],
+        compliance: [] as string[],
+      },
       copyrightNotice:
         "© 2026年～現在 QWQ Inc. またはその関連会社。全ての権利を留保します。",
       eeo:
