@@ -142,6 +142,210 @@ a {
   background: var(--green);
 }
 
+/* ---------------- Menu button + gradient overlay ---------------- */
+.menu-btn {
+  position: fixed;
+  top: clamp(14px, 3vw, 24px);
+  left: clamp(16px, 4vw, 38px);
+  z-index: 40;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--hair);
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+  transition: border-color 0.18s, background 0.18s;
+}
+
+.menu-btn:hover {
+  border-color: var(--green);
+}
+
+.menu-bars {
+  display: grid;
+  gap: 4px;
+  width: 18px;
+}
+
+.menu-bars span {
+  height: 2px;
+  background: var(--ink);
+  border-radius: 2px;
+  transition: background 0.18s;
+}
+
+.menu-bars span:nth-child(1) {
+  width: 18px;
+}
+.menu-bars span:nth-child(2) {
+  width: 12px;
+}
+.menu-bars span:nth-child(3) {
+  width: 16px;
+}
+
+.menu-btn:hover .menu-bars span {
+  background: var(--green);
+}
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.42s ease, visibility 0.42s;
+}
+
+.menu-overlay.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* 动态绿→黄渐变光晕 */
+.menu-overlay::before {
+  content: "";
+  position: absolute;
+  inset: -25%;
+  background: linear-gradient(
+    120deg,
+    rgba(60, 143, 49, 0.16),
+    rgba(255, 210, 58, 0.24),
+    rgba(42, 108, 33, 0.14)
+  );
+  background-size: 220% 220%;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  animation: menuGrad 15s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.menu-overlay.show::before {
+  opacity: 1;
+}
+
+@keyframes menuGrad {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.menu-close {
+  position: fixed;
+  top: clamp(10px, 3vw, 20px);
+  right: clamp(12px, 4vw, 32px);
+  z-index: 2;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  line-height: 1;
+  color: var(--ink-soft);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.18s, transform 0.25s;
+}
+
+.menu-close:hover {
+  color: var(--green);
+  transform: rotate(90deg);
+}
+
+.menu-nav {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 0 26px;
+}
+
+.menu-nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 600px;
+  text-align: center;
+}
+
+.menu-nav li {
+  margin: clamp(8px, 1.7vh, 18px) 0;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transition-delay: calc(var(--i) * 60ms);
+}
+
+.menu-overlay.show .menu-nav li {
+  opacity: 1;
+  transform: none;
+}
+
+.menu-item {
+  position: relative;
+  font-family: inherit;
+  font-size: clamp(26px, 5vw, 46px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 2px 6px;
+  transition: color 0.2s;
+}
+
+.menu-item::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  bottom: -1px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--green), var(--yellow));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.28s ease;
+}
+
+.menu-item:hover {
+  color: var(--green-deep);
+}
+
+.menu-item:hover::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-overlay,
+  .menu-overlay::before,
+  .menu-nav li,
+  .menu-item,
+  .menu-item::after,
+  .menu-close {
+    transition: none;
+    animation: none;
+  }
+  .menu-nav li {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 .card {
   width: 100%;
   max-width: 560px;

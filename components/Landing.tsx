@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Icon from "@/components/Icons";
+import NavMenu from "@/components/NavMenu";
 import { site, type Locale } from "@/lib/site";
 
 const LOCALES = Object.keys(site.locales) as Locale[];
@@ -41,6 +42,8 @@ export default function Landing() {
 
   return (
     <main className="page">
+      <NavMenu items={t.nav} menuLabel={t.menuLabel} closeLabel={t.closeLabel} />
+
       <div className="lang-switch" role="group" aria-label="Language">
         {LOCALES.map((l) => (
           <button
