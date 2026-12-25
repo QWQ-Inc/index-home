@@ -668,6 +668,16 @@ a {
   animation: regpopIn 0.16s ease-out;
 }
 
+/* 透明桥接区，覆盖弹窗与触发点之间的缝隙，让鼠标能平滑移入 */
+.regpop-card::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 14px;
+}
+
 @keyframes regpopIn {
   from {
     opacity: 0;

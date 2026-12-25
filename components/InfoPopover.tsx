@@ -37,7 +37,26 @@ export default function InfoPopover({
   const [pinned, setPinned] = useState(false);
   const [didCopy, setDidCopy] = useState(false);
   const wrapRef = useRef<HTMLSpanElement>(null);
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const open = hover || pinned;
+
+  const cancelClose = () => {
+    if (closeTimer.current) {
+      clearTimeout(closeTimer.current);
+      closeTimer.current = null;
+    }
+  };
+  const openHover = () => {
+    cancelClose();
+    setHover(true);
+  };
+  // 延迟关闭，留出时间让鼠标从触发点移到弹窗里（否则穿过缝隙就关了）
+  const scheduleClose = () => {
+    cancelClose();
+    closeTimer.current = setTimeout(() => setHover(false), 180);
+  };
+
+  useEffect(() => () => cancelClose(), []);
 
   useEffect(() => {
     if (!pinned) return;
@@ -70,8 +89,8 @@ export default function InfoPopover({
     <span
       className="regpop"
       ref={wrapRef}
-      onMouseEnter={() => setHover(true)}
-      onMouseLeave={() => setHover(false)}
+      onMouseEnter={openHover}
+      onMouseLeave={scheduleClose}
     >
       <button
         type="button"
@@ -79,8 +98,8 @@ export default function InfoPopover({
         aria-expanded={open}
         aria-label={title}
         onClick={() => setPinned((v) => !v)}
-        onFocus={() => setHover(true)}
-        onBlur={() => setHover(false)}
+        onFocus={openHover}
+        onBlur={scheduleClose}
       >
         {value}
         <svg className="regpop-i" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
