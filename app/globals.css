@@ -544,6 +544,32 @@ a {
   margin-bottom: 0;
 }
 
+.subpage-body a {
+  color: var(--green-deep);
+  border-bottom: 1px solid var(--hair);
+  transition: border-color 0.18s;
+  word-break: break-word;
+}
+
+.subpage-body a:hover {
+  border-bottom-color: var(--green);
+}
+
+.subpage-back {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: clamp(16px, 3.5vh, 30px);
+  font-size: 13px;
+  color: var(--ink-faint);
+  transition: color 0.18s;
+}
+
+.subpage-back:hover {
+  color: var(--green-deep);
+}
+
 /* ---------------- Intro ---------------- */
 .intro {
   max-width: 460px;

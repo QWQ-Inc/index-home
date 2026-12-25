@@ -91,11 +91,21 @@ export const site = {
         contact: "Contact",
       },
       comingSoon: "This section is coming soon.",
+      backHome: "Back to home",
       // 子页正文：每页一个“段落数组”，一段一个字符串。留空 [] = 显示 comingSoon。
       // 示例：about: ["QWQ Inc. builds cloud, networking and software.", "Founded in 2026 in Delaware."],
+      // 正文支持 [文字](链接) 写法，会渲染成链接。
       pageBody: {
-        about: [] as string[],
-        business: [] as string[],
+        about: [
+          "QWQ Inc. was founded in May 2026 and is incorporated in Delaware, U.S.A. We work in cloud computing, software development and technical support.",
+          "We believe good infrastructure should be simple, reliable and open to everyone. Leave the complexity to us, and keep things simple for you.",
+        ] as string[],
+        business: [
+          "QWQ is built around two main product lines — artificial intelligence and our cloud platform — spanning everything from core infrastructure to the applications on top.",
+          "[ai.qwq.us](https://ai.qwq.us) — our AI product line, offering AI capabilities and services for developers and businesses.",
+          "[se.qwq.us](https://se.qwq.us) — our cloud and platform product line, helping teams build, deploy and operate more simply.",
+          "Want to know more about either line? Reach out to us directly.",
+        ] as string[],
         investors: [] as string[],
         media: [] as string[],
         compliance: [] as string[],
@@ -142,10 +152,19 @@ export const site = {
         contact: "联系方式",
       },
       comingSoon: "本栏目内容建设中。",
+      backHome: "返回首页",
       // 子页正文：每页一个“段落数组”，一段一个字符串。留空 [] = 显示 comingSoon。
       pageBody: {
-        about: [] as string[],
-        business: [] as string[],
+        about: [
+          "库哇库股份有限公司（QWQ Inc.）成立于 2026 年 5 月，注册于美国特拉华州，是一家做云计算、软件开发和技术支持的公司。",
+          "我们相信好的基础设施应当简单、可靠、对所有人开放。把复杂留给我们，把简单交给你。",
+        ] as string[],
+        business: [
+          "QWQ 目前围绕两条主要产品线展开：人工智能与云平台，覆盖从底层基础设施到上层应用的能力。",
+          "[ai.qwq.us](https://ai.qwq.us) —— 人工智能产品线，面向开发者与企业提供 AI 能力与服务。",
+          "[se.qwq.us](https://se.qwq.us) —— 云与平台产品线，帮助团队更简单地构建、部署与运维。",
+          "想进一步了解某条产品线，欢迎直接联系我们。",
+        ] as string[],
         investors: [] as string[],
         media: [] as string[],
         compliance: [] as string[],
@@ -191,10 +210,19 @@ export const site = {
         contact: "聯絡方式",
       },
       comingSoon: "本欄目內容建置中。",
+      backHome: "返回首頁",
       // 子頁正文：每頁一個「段落陣列」，一段一個字串。留空 [] = 顯示 comingSoon。
       pageBody: {
-        about: [] as string[],
-        business: [] as string[],
+        about: [
+          "庫哇庫股份有限公司（QWQ Inc.）成立於 2026 年 5 月，註冊於美國德拉瓦州，是一家做雲端運算、軟體開發與技術支援的公司。",
+          "我們相信好的基礎設施應當簡單、可靠、對所有人開放。把複雜留給我們，把簡單交給你。",
+        ] as string[],
+        business: [
+          "QWQ 目前圍繞兩條主要產品線展開：人工智慧與雲端平台，涵蓋從底層基礎設施到上層應用的能力。",
+          "[ai.qwq.us](https://ai.qwq.us) —— 人工智慧產品線，面向開發者與企業提供 AI 能力與服務。",
+          "[se.qwq.us](https://se.qwq.us) —— 雲端與平台產品線，協助團隊更簡單地建置、部署與維運。",
+          "想進一步了解某條產品線，歡迎直接聯絡我們。",
+        ] as string[],
         investors: [] as string[],
         media: [] as string[],
         compliance: [] as string[],
@@ -240,10 +268,19 @@ export const site = {
         contact: "お問い合わせ",
       },
       comingSoon: "このセクションは準備中です。",
+      backHome: "ホームに戻る",
       // 子ページ本文：各ページを「段落の配列」で。空 [] の場合は comingSoon を表示。
       pageBody: {
-        about: [] as string[],
-        business: [] as string[],
+        about: [
+          "QWQ Inc.（库哇库股份有限公司）は 2026 年 5 月に設立され、米国デラウェア州で登記された、クラウドコンピューティング・ソフトウェア開発・技術サポートを手がける会社です。",
+          "優れたインフラは、シンプルで、信頼でき、誰にでも開かれているべきだと考えています。複雑さは私たちに、シンプルさをあなたに。",
+        ] as string[],
+        business: [
+          "QWQ は主に 2 つのプロダクトライン——人工知能とクラウドプラットフォーム——を展開し、基盤から上位アプリケーションまでをカバーしています。",
+          "[ai.qwq.us](https://ai.qwq.us) —— 開発者と企業向けに AI 機能とサービスを提供する AI プロダクトライン。",
+          "[se.qwq.us](https://se.qwq.us) —— チームがよりシンプルに構築・デプロイ・運用できるよう支援する、クラウド／プラットフォームのプロダクトライン。",
+          "いずれかのラインについて詳しく知りたい場合は、お気軽にお問い合わせください。",
+        ] as string[],
         investors: [] as string[],
         media: [] as string[],
         compliance: [] as string[],
