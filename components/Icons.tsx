@@ -9,6 +9,14 @@ const stroke: Record<string, React.ReactNode> = {
     </>
   ),
   arrow: <path d="M5 12h14m-6-6 6 6-6 6" />,
+  globe: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M3 12h18" />
+      <path d="M12 3c2.6 2.7 3.9 5.9 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.9-3.9-9S9.4 5.7 12 3Z" />
+    </>
+  ),
+  check: <path d="m5 12.5 4.2 4.2L19 7" />,
 };
 
 /** 填充图标 */

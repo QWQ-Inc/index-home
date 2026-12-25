@@ -32,11 +32,21 @@ export const site = {
     { type: "github", label: "GitHub", href: "https://github.com/QWQ-Inc" },
   ],
 
+  // 语言下拉里每项的「母语名 + 英文名」。code 必须对应 locales 的键。
+  // 显示顺序即此数组顺序。
+  languages: [
+    { code: "en", native: "English", name: "English" },
+    { code: "zh", native: "简体中文", name: "Simplified Chinese" },
+    { code: "zh-Hant", native: "繁體中文", name: "Traditional Chinese" },
+    { code: "ja", native: "日本語", name: "Japanese" },
+  ],
+
   // 顺序即语言切换器的显示顺序。无浏览器匹配时默认 en。
   locales: {
     en: {
       htmlLang: "en",
       switchLabel: "EN",
+      langLabel: "Language",
       subName: "",
       intro:
         "QWQ Inc. is a technology company incorporated in Delaware, U.S.A. We build cloud, networking and software. If that's what you need, reach out directly.",
@@ -60,6 +70,7 @@ export const site = {
     zh: {
       htmlLang: "zh-CN",
       switchLabel: "简",
+      langLabel: "语言",
       subName: "库哇库股份有限公司",
       intro:
         "库哇库股份有限公司（QWQ Inc.）注册于美国特拉华州，做云计算、网络和软件。如果正好是你需要的，欢迎直接联系。",
@@ -82,6 +93,7 @@ export const site = {
     "zh-Hant": {
       htmlLang: "zh-Hant",
       switchLabel: "繁",
+      langLabel: "語言",
       subName: "庫哇庫股份有限公司",
       intro:
         "庫哇庫股份有限公司（QWQ Inc.）註冊於美國德拉瓦州，從事雲端運算、網路與軟體。如果正好是你需要的，歡迎直接聯繫。",
@@ -104,6 +116,7 @@ export const site = {
     ja: {
       htmlLang: "ja",
       switchLabel: "日",
+      langLabel: "言語",
       subName: "",
       intro:
         "QWQ Inc. は米国デラウェア州で登記されたテクノロジー企業です。クラウド、ネットワーク、ソフトウェアを手がけています。ご入用でしたら、お気軽にご連絡ください。",

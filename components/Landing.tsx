@@ -3,9 +3,8 @@
 import { useEffect, useState } from "react";
 import Icon from "@/components/Icons";
 import NavMenu from "@/components/NavMenu";
+import LangSwitch from "@/components/LangSwitch";
 import { site, type Locale } from "@/lib/site";
-
-const LOCALES = Object.keys(site.locales) as Locale[];
 
 /** 根据浏览器语言选择；无匹配默认英文。 */
 function detectLocale(): Locale {
@@ -44,19 +43,7 @@ export default function Landing() {
     <main className="page">
       <NavMenu groups={t.nav} menuLabel={t.menuLabel} closeLabel={t.closeLabel} />
 
-      <div className="lang-switch" role="group" aria-label="Language">
-        {LOCALES.map((l) => (
-          <button
-            key={l}
-            type="button"
-            className={`lang-opt${l === lang ? " active" : ""}`}
-            aria-pressed={l === lang}
-            onClick={() => setLang(l)}
-          >
-            {site.locales[l].switchLabel}
-          </button>
-        ))}
-      </div>
+      <LangSwitch lang={lang} onChange={setLang} label={t.langLabel} />
 
       <article className="card">
         <div className="lockup">
