@@ -105,6 +105,38 @@ a {
   padding: clamp(24px, 5vh, 64px) 26px;
 }
 
+/* 路由切换：整页淡入（含固定的菜单/语言按钮，仅透明度、不位移） */
+.route-fade {
+  animation: routeFade 0.3s ease;
+}
+
+@keyframes routeFade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* 内容卡片额外带轻微上滑（卡片非固定元素，位移安全） */
+.card,
+.subpage-card {
+  animation: contentIn 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes contentIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-fade,
+  .card,
+  .subpage-card {
+    animation: none;
+  }
+}
+
 /* ---------------- Language switch (globe + dropdown) ---------------- */
 .lang {
   position: fixed;

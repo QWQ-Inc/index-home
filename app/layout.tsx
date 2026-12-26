@@ -3,6 +3,7 @@ import "./globals.css";
 import { site } from "@/lib/site";
 import HashBuffett from "@/components/HashBuffett";
 import Toaster from "@/components/Toaster";
+import PageTransition from "@/components/PageTransition";
 
 export const metadata: Metadata = {
   title: `${site.name}`,
@@ -18,7 +19,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <HashBuffett />
-        {children}
+        <PageTransition>{children}</PageTransition>
         <Toaster />
       </body>
     </html>
