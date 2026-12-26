@@ -19,58 +19,62 @@ export default function Landing() {
 
       <LangSwitch lang={lang} onChange={setLang} label={t.langLabel} />
 
-      <article className="card">
-        <div className="lockup">
-          <img className="logo" src="/qwq-wordmark.png" alt={site.name} width={992} height={147} />
-        </div>
-        {t.subName && <p className="cn-name">{t.subName}</p>}
+      <section className="hero">
+        <article className="card">
+          <div className="lockup">
+            <img className="logo" src="/qwq-wordmark.png" alt={site.name} width={992} height={147} />
+          </div>
+          {t.subName && <p className="cn-name">{t.subName}</p>}
 
-        <p className="intro">{t.intro}</p>
+          <p className="intro">{t.intro}</p>
 
-        <p className="contact">
-          <span className="tag">{t.contactLabel}</span>
-          <a href={`mailto:${site.email}`}>{site.email}</a>
-        </p>
+          <p className="contact">
+            <span className="tag">{t.contactLabel}</span>
+            <a href={`mailto:${site.email}`}>{site.email}</a>
+          </p>
 
-        <div className="meta">
-          <span className="meta-label">{t.phoneLabel}</span>
-          <span className="meta-val">
-            <a href={`tel:${site.phone.replace(/[^+\d]/g, "")}`}>{site.phone}</a>
-          </span>
-          <span className="meta-label">{t.addressLabel}</span>
-          <span className="meta-val">{site.address}</span>
-          <span className="meta-label">{t.regLabel}</span>
-          <span className="meta-val">
-            <InfoPopover
-              value={site.regNo}
-              title={t.regPopTitle}
-              image={site.regImage}
-              imageAlt={t.regImageAlt}
-              copyText={`QWQ INC. ${site.regNo}`}
-              copyLabel={t.regCopy}
-              copiedLabel={t.regCopied}
-              verifyHref={site.regSearchUrl}
-              verifyLabel={t.regVerify}
-            />
-          </span>
-          <span className="meta-label">{t.leiLabel}</span>
-          <span className="meta-val">
-            <InfoPopover
-              value={site.lei}
-              mono
-              title={t.leiPopTitle}
-              code={site.lei}
-              desc={t.leiPopDesc}
-              copyText={site.lei}
-              copyLabel={t.leiCopy}
-              copiedLabel={t.regCopied}
-              verifyHref={site.leiUrl}
-              verifyLabel={t.leiVerify}
-            />
-          </span>
-        </div>
+          <div className="meta">
+            <span className="meta-label">{t.phoneLabel}</span>
+            <span className="meta-val">
+              <a href={`tel:${site.phone.replace(/[^+\d]/g, "")}`}>{site.phone}</a>
+            </span>
+            <span className="meta-label">{t.addressLabel}</span>
+            <span className="meta-val">{site.address}</span>
+            <span className="meta-label">{t.regLabel}</span>
+            <span className="meta-val">
+              <InfoPopover
+                value={site.regNo}
+                title={t.regPopTitle}
+                image={site.regImage}
+                imageAlt={t.regImageAlt}
+                copyText={`QWQ INC. ${site.regNo}`}
+                copyLabel={t.regCopy}
+                copiedLabel={t.regCopied}
+                verifyHref={site.regSearchUrl}
+                verifyLabel={t.regVerify}
+              />
+            </span>
+            <span className="meta-label">{t.leiLabel}</span>
+            <span className="meta-val">
+              <InfoPopover
+                value={site.lei}
+                mono
+                title={t.leiPopTitle}
+                code={site.lei}
+                desc={t.leiPopDesc}
+                copyText={site.lei}
+                copyLabel={t.leiCopy}
+                copiedLabel={t.regCopied}
+                verifyHref={site.leiUrl}
+                verifyLabel={t.leiVerify}
+              />
+            </span>
+          </div>
+        </article>
+      </section>
 
-        <footer className="ft">
+      <footer className="site-footer">
+        <div className="ft">
           <span className="copyright">
             © {year} {site.name} · {site.incorporation}
           </span>
@@ -91,7 +95,7 @@ export default function Landing() {
               ))}
             </span>
           )}
-        </footer>
+        </div>
 
         <div className="fineprint">
           <p>{t.copyrightNotice}</p>
@@ -110,7 +114,7 @@ export default function Landing() {
             </a>
           </div>
         )}
-      </article>
+      </footer>
     </main>
   );
 }

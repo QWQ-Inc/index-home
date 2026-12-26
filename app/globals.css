@@ -100,9 +100,29 @@ a {
 .page {
   position: relative;
   min-height: 100svh;
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   padding: clamp(24px, 5vh, 64px) 26px;
+}
+
+/* 首页：主内容在剩余空间里居中，页脚钉在底部 */
+.hero {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-footer {
+  width: 100%;
+  max-width: 560px;
+}
+
+/* 子页只有一张卡片：整体垂直居中 */
+.subpage {
+  justify-content: center;
 }
 
 /* 路由切换：整页淡入（含固定的菜单/语言按钮，仅透明度、不位移） */
@@ -562,7 +582,7 @@ a {
 .subpage-body {
   margin: clamp(18px, 3.5vh, 30px) auto 0;
   max-width: 540px;
-  text-align: center;
+  text-align: left;
 }
 
 .subpage-body p {
@@ -829,7 +849,7 @@ a {
 
 /* ---------------- Footer ---------------- */
 .ft {
-  margin-top: clamp(40px, 8vh, 80px);
+  margin-top: clamp(28px, 5vh, 56px);
   padding-top: 22px;
   border-top: 1px solid var(--hair);
   display: flex;
